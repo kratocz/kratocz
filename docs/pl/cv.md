@@ -34,19 +34,19 @@
 * **2015 – obecnie: Działalność gospodarcza** – rozwój prezentacji internetowych i API w PHP, Java, JavaScript, TypeScript, administracja serwerów Linux, specjalista AI
 * **2013 – 2014: [RTsoft, s.r.o.](https://www.rtsoft.cz/)** – PHP/full-stack developer, projekty e-commerce (knihydobrovsky.cz, pepa.cz), systemy intranetowe, strony internetowe na zamówienie
 * **luty – sierpień 2011: [Swistar s.r.o.](https://www.swistar.cz/)** – aplikacja hotelowa na tablety Android
-* **2007: [Uniwersytet Zachodnioczesski](https://www.zcu.cz/)** – rozwój strony International Student Club
+* **2007: [Uniwersytet Zachodnioczeski](https://www.zcu.cz/)** – rozwój strony International Student Club
 * **2002 – 2004: [Szpital Tábor](https://www.nemta.cz/)** – rozwój strony intranetowej (używana przez ponad 20 lat)
 * **2002 (5 miesięcy): [Szpital Tábor](https://www.nemta.cz/)** – stanowisko stałe w dziale IT
 
 ## Wykształcenie
 
-* **2002 – 2007: [Uniwersytet Zachodnioczesski w Pilźnie](https://www.zcu.cz/)** – Ing., Informatyka i Techniki Obliczeniowe, specjalizacja Systemy Rozproszone, 2 lata stypendium za wyniki w nauce
-* **1997 – 2001: [SPŠ A VOŠ Písek](https://www.sps-pi.cz/)** – szkoła elektrotechniczna: komputery elektroniczne
+* **2002 – 2007: [Uniwersytet Zachodnioczeski w Pilźnie](https://www.zcu.cz/)** – Ing., Informatyka i Techniki Obliczeniowe, specjalizacja Systemy Rozproszone, 2 lata stypendium za wyniki w nauce
+* **1997 – 2001: [SPŠ a VOŠ Písek](https://www.sps-pi.cz/)** – szkoła elektrotechniczna: komputery elektroniczne
 
 ## Badania
 
 * **Prototyp sieci neuronowej typu spiking (2014):** implementacja na GPU w CUDA (CUDAfy.net) z wizualizacją propagacji potencjału; demo: [youtube.com/watch?v=gGi28vx0NdQ](https://www.youtube.com/watch?v=gGi28vx0NdQ)
-* **Praca rygorystyczna (pomyślnie obroniona 2013):** agentowe środowisko symulacyjne dla AGI (wirtualne środowisko z agentami; przechowywanie scenariuszy); abstrakt + pełny tekst: [dspace.zcu.cz/items/d2bd3155-a7a7-4f88-9250-a859a7824d37](https://dspace.zcu.cz/items/d2bd3155-a7a7-4f88-9250-a859a7824d37)
+* **Praca rygorystyczna (pomyślnie obroniona 2013):** agentowe środowisko symulacyjne dla AGI (wirtualne środowisko z agentami; przechowywanie scenariuszy i wyszukiwanie wiedzy); abstrakt + pełny tekst: [dspace.zcu.cz/items/d2bd3155-a7a7-4f88-9250-a859a7824d37](https://dspace.zcu.cz/items/d2bd3155-a7a7-4f88-9250-a859a7824d37)
 
 ## Ukończone kursy
 
@@ -71,7 +71,7 @@
 
 ## Kursy w trakcie
 
-* **Game design dla początkujących** (SKVOT, 2026, instruktorki: Katarína Ferencová - Senior Expert Technical Designer, Elsewhere Entertainment (Activision), i Lenka Krsová - Living World Designer, Fool's Theory, [kurs](https://skvt.cz/course/122-game-design-pro-zacatecniky)) – role w tworzeniu gier, dokument game designu, Unreal Engine 5 i skrypty Blueprint, psychologia gracza, mechaniki gry, level design, storytelling, balansowanie, AI i multiplayer; termin: 15 września – 15 grudnia 2026, wt. + czw. 18:00–19:30 (26 lekcji), w związku z tworzeniem własnej gry [IronHell](https://ironhell.krato.cz)
+* **Game design dla początkujących** (SKVOT, 2026, instruktorki: Katarína Ferencová - Senior Expert Technical Designer, Elsewhere Entertainment (Activision), i Lenka Krsová - Living World Designer, Fool's Theory, [kurs](https://skvt.cz/course/122-game-design-pro-zacatecniky)) – role w tworzeniu gier, dokument game designu, Unreal Engine 5 i skrypty Blueprint, psychologia gracza, mechaniki gry, level design, storytelling, balansowanie, AI i multiplayer; termin: 15 września – 15 grudnia 2026, wt. + czw. 18:00–19:30 (26 lekcji), w związku z tworzeniem własnej gry [IronHell](https://ironhell.krato.cz) i kolejnych gier w przyszłości
 
 ## Planowane kursy
 
@@ -92,10 +92,10 @@
 
 ## Wybrane doświadczenie
 
-* **Agile workflow:** codzienne spotkania Scrum wideo po angielsku, zarządzanie projektami (ClickUp/Jira), komunikacja zespołowa (Slack), kontrola wersji i CI/CD (GitLab, GitHub), rozwój (IntelliJ IDEA Ultimate, Claude Code), bazy danych (DBeaver), terminal, SSH
+* **Agile workflow:** codzienne spotkania Scrum wideo po angielsku, zarządzanie projektami (ClickUp/Jira), komunikacja zespołowa (Slack), kontrola wersji i CI/CD (GitLab, GitHub), rozwój (IntelliJ IDEA Ultimate, Claude Code), bazy danych (DBeaver), testowanie API (Postman), terminal, SSH
 * **Ekspertyza PHP:** frameworki (Nette), systemy szablonów (Latte, Smarty), MVC, Repository pattern, Dependency Injection, DRY, SOLID, typy projektów (Backend API, prezentacje internetowe, systemy intranetowe, REST API, e-commerce, interfejsy administracyjne), kluczowe projekty (ProfiSMS - odbiór SMS przez API, usługi backendowe, cloud; RTsoft - knihydobrovsky.cz, pepa.cz)
-* **Konkursy programistyczne:** ACM ICPC – reprezentacja Czech w rundzie europejskiej w Budapeszcie (2005, 2006), rundzie ogólnokrajowej w Pradze (2004-2006), reprezentacja w rundzie regionalnej (České Budějovice) i ogólnokrajowej (Mladá Boleslav, 1997) podczas szkoły podstawowej i średniej
-* **Języki:** Czeski (język ojczysty), Angielski (zaawansowany – pisemnie i ustnie)
+* **Konkursy programistyczne:** ACM ICPC – reprezentacja Czech w rundzie europejskiej w Budapeszcie (2005, 2006), rundzie ogólnokrajowej w Pradze (2004–2006), reprezentacja w rundzie regionalnej (České Budějovice) i ogólnokrajowej (Mladá Boleslav, 1997) podczas szkoły podstawowej i średniej
+* **Języki:** czeski (język ojczysty), angielski (zaawansowany – pisemnie i ustnie)
 
 ## Zainteresowania
 

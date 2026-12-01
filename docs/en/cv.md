@@ -71,7 +71,7 @@
 
 ## Ongoing Courses
 
-* **Game Design for Beginners** (SKVOT, 2026, instructors: Katarína Ferencová - Senior Expert Technical Designer, Elsewhere Entertainment (Activision), and Lenka Krsová - Living World Designer, Fool's Theory, [course](https://skvt.cz/course/122-game-design-pro-zacatecniky)) – roles in game development, game design document, Unreal Engine 5 and Blueprint scripting, player psychology, game mechanics, level design, storytelling, balancing, AI and multiplayer; runs 15 September – 15 December 2026, Tue + Thu 18:00–19:30 (26 lessons), taken for the development of my own game [IronHell](https://ironhell.krato.cz)
+* **Game Design for Beginners** (SKVOT, 2026, instructors: Katarína Ferencová - Senior Expert Technical Designer, Elsewhere Entertainment (Activision), and Lenka Krsová - Living World Designer, Fool's Theory, [course](https://skvt.cz/course/122-game-design-pro-zacatecniky)) – roles in game development, game design document, Unreal Engine 5 and Blueprint scripting, player psychology, game mechanics, level design, storytelling, balancing, AI and multiplayer; runs 15 September – 15 December 2026, Tue + Thu 18:00–19:30 (26 lessons), taken for the development of my own game [IronHell](https://ironhell.krato.cz) and further games in the future
 
 ## Planned Courses
 
@@ -94,13 +94,13 @@
 
 * **Agile workflow:** daily Scrum video meetings in English, project management (ClickUp/Jira), team communication (Slack), version control and CI/CD (GitLab, GitHub), development (IntelliJ IDEA Ultimate, Claude Code), database (DBeaver), API testing (Postman), terminal, SSH
 * **PHP expertise:** frameworks (Nette), template systems (Latte, Smarty), MVC, Repository pattern, Dependency Injection, DRY, SOLID, project types (Backend API, web presentations, intranet systems, REST API, e-commerce, admin interfaces), key projects (ProfiSMS - SMS reception via API, backend services, cloud; RTsoft - knihydobrovsky.cz, pepa.cz)
-* **Programming contests:** ACM ICPC – Czech Republic representation at European round in Budapest (2005, 2006), nationwide round in Prague (2004-2006), regional (České Budějovice) and nationwide round (Mladá Boleslav, 1997) during elementary and high school
+* **Programming contests:** ACM ICPC – Czech Republic representation at European round in Budapest (2005, 2006), nationwide round in Prague (2004–2006), regional (České Budějovice) and nationwide round (Mladá Boleslav, 1997) during elementary and high school
 * **Languages:** Czech (native speaker), English (advanced – in writing and speech)
 
 ## Interests
 
 * **Professionally:** learning and applying modern IT technologies, Linux OS, LLM agents
-* **Recreationally:** Inline skating, swimming, music, horseback riding, chess, computer games
+* **Recreationally:** inline skating, swimming, music, horseback riding, chess, computer games
 
 ## Business Card (QR code)
 

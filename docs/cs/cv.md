@@ -30,18 +30,18 @@
 ## Pracovní zkušenosti
 
 * **duben – listopad 2026: [NTIT Group s.r.o.](https://ntit.cz/)** – tech lead, DevOps engineer
-* **2017 – duben 2026: [ProfiSMS, s.r.o.](https://www.profisms.cz/)** – PHP/full-stack vývojář, backendové služby, API integrace, administrace Linux serverů, cloud deployment
-* **2015 – dosud: OSVČ** – vývoj webových prezentací a API v PHP, Java, JavaScript, TypeScript, administrace Linuxových serverů, AI specialista
+* **2017 – duben 2026: [ProfiSMS, s.r.o.](https://www.profisms.cz/)** – PHP/full-stack vývojář, backendové služby, API integrace, administrace linuxových serverů, cloud deployment
+* **2015 – dosud: OSVČ** – vývoj webových prezentací a API v PHP, Java, JavaScript, TypeScript, administrace linuxových serverů, AI specialista
 * **2013 – 2014: [RTsoft, s.r.o.](https://www.rtsoft.cz/)** – PHP/full-stack vývojář, e-commerce projekty (knihydobrovsky.cz, pepa.cz), intranetové systémy, webové stránky na zakázku
 * **únor – srpen 2011: [Swistar s.r.o.](https://www.swistar.cz/)** – hotelová kniha pro tablety s OS Android
-* **2007: [Západočeská Univerzita](https://www.zcu.cz/)** – vývoj webu International Student Club
+* **2007: [Západočeská univerzita](https://www.zcu.cz/)** – vývoj webu International Student Club
 * **2002 – 2004: [Nemocnice Tábor](https://www.nemta.cz/)** – vývoj intranetových stránek (používány přes 20 let)
 * **2002 (5 měsíců): [Nemocnice Tábor](https://www.nemta.cz/)** – HPP na oddělení informačních systémů
 
 ## Vzdělání
 
-* **2002 – 2007: [Západočeská Univerzita v Plzni](https://www.zcu.cz/)** – Ing., Informatika a Výpočetní Technika, specializace Distribuované Systémy, 2 roky prospěchové stipendium
-* **1997 – 2001: [SPŠ A VOŠ Písek](https://www.sps-pi.cz/)** – elektrotechnická průmyslová škola, obor el. počítače
+* **2002 – 2007: [Západočeská univerzita v Plzni](https://www.zcu.cz/)** – Ing., Informatika a výpočetní technika, specializace Distribuované systémy, 2 roky prospěchové stipendium
+* **1997 – 2001: [SPŠ a VOŠ Písek](https://www.sps-pi.cz/)** – elektrotechnická průmyslová škola, obor el. počítače
 
 ## Výzkum
 
@@ -71,7 +71,7 @@
 
 ## Probíhající kurzy
 
-* **Game design pro začátečníky** (SKVOT, 2026, lektorky: Katarína Ferencová - Senior Expert Technical Designer, Elsewhere Entertainment (Activision), a Lenka Krsová - Living World Designer, Fool's Theory, [kurz](https://skvt.cz/course/122-game-design-pro-zacatecniky)) – role v herním vývoji, game design dokument, Unreal Engine 5 a Blueprint skriptování, psychologie hráče, herní mechaniky, level design, storytelling, vyvažování, AI a multiplayer; běh 15. 9. – 15. 12. 2026, út + čt 18:00–19:30 (26 lekcí), kvůli vývoji vlastní hry [IronHell](https://ironhell.krato.cz)
+* **Game design pro začátečníky** (SKVOT, 2026, lektorky: Katarína Ferencová - Senior Expert Technical Designer, Elsewhere Entertainment (Activision), a Lenka Krsová - Living World Designer, Fool's Theory, [kurz](https://skvt.cz/course/122-game-design-pro-zacatecniky)) – role v herním vývoji, game design dokument, Unreal Engine 5 a Blueprint skriptování, psychologie hráče, herní mechaniky, level design, storytelling, vyvažování, AI a multiplayer; běh 15. 9. – 15. 12. 2026, út + čt 18:00–19:30 (26 lekcí), kvůli vývoji vlastní hry [IronHell](https://ironhell.krato.cz) a dalších her v budoucnu
 
 ## Plánované kurzy
 
@@ -94,13 +94,13 @@
 
 * **Agilní workflow:** denní Scrum videomeetingy v angličtině, projektové řízení (ClickUp/Jira), týmová komunikace (Slack), verzování a CI/CD (GitLab, GitHub), vývoj (IntelliJ IDEA Ultimate, Claude Code), databáze (DBeaver), API testování (Postman), terminál, SSH
 * **PHP expertise:** frameworky (Nette), template systémy (Latte, Smarty), MVC, Repository pattern, Dependency Injection, DRY, SOLID, typy projektů (Backend API, webové prezentace, intranetové systémy, REST API, e-commerce, administrační rozhraní), klíčové projekty (ProfiSMS - příjem SMS přes API, backendové služby, cloud; RTsoft - knihydobrovsky.cz, pepa.cz)
-* **Programátorské soutěže:** ACM ICPC – reprezentace ČR na evropském kole v Budapešti (2005, 2006), celostátním kole v Praze (2004-2006), reprezentace na krajském (České Budějovice) a celostátním kole (Mladá Boleslav, 1997) během základní a střední školy
-* **Jazyky:** Čeština (rodilý mluvčí), Angličtina (pokročilý – písmem a slovem)
+* **Programátorské soutěže:** ACM ICPC – reprezentace ČR na evropském kole v Budapešti (2005, 2006), celostátním kole v Praze (2004–2006), reprezentace na krajském (České Budějovice) a celostátním kole (Mladá Boleslav, 1997) během základní a střední školy
+* **Jazyky:** čeština (rodilý mluvčí), angličtina (pokročilý – písmem a slovem)
 
 ## Zájmy
 
 * **Profesionálně:** studium a aplikace moderních IT technologií, OS Linux, LLM agenti
-* **Rekreačně:** In-line bruslení, plavání, hudba, jízda na koni, šachy, počítačové hry
+* **Rekreačně:** in-line bruslení, plavání, hudba, jízda na koni, šachy, počítačové hry
 
 ## Vizitka (QR kód)
 
