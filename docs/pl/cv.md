@@ -33,7 +33,7 @@
 * **2017 – kwiecień 2026: [ProfiSMS, s.r.o.](https://www.profisms.cz/)** – PHP/full-stack developer, usługi backendowe, integracja API, administracja serwerów Linux, wdrożenia w chmurze
 * **2015 – obecnie: Działalność gospodarcza** – rozwój prezentacji internetowych i API w PHP, Java, JavaScript, TypeScript, administracja serwerów Linux, specjalista AI
 * **2013 – 2014: [RTsoft, s.r.o.](https://www.rtsoft.cz/)** – PHP/full-stack developer, projekty e-commerce (knihydobrovsky.cz, pepa.cz), systemy intranetowe, strony internetowe na zamówienie
-* **luty – sierpień 2011: [Swistar s.r.o.](https://www.swistar.cz/)** – aplikacja hotelowa na tablety Android
+* **luty – sierpień 2011: [Swistar s.r.o.](https://www.swistar.cz/)** – oprogramowanie na hotelowe i restauracyjne tablety z Androidem (przegląd usług hotelowych, zamawianie w restauracji)
 * **2007: [Uniwersytet Zachodnioczeski](https://www.zcu.cz/)** – rozwój strony International Student Club
 * **2002 – 2004: [Szpital Tábor](https://www.nemta.cz/)** – rozwój strony intranetowej (używana przez ponad 20 lat)
 * **2002 (5 miesięcy): [Szpital Tábor](https://www.nemta.cz/)** – stanowisko stałe w dziale IT
