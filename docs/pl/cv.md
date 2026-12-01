@@ -35,7 +35,7 @@
 * **2013 – 2014: [RTsoft, s.r.o.](https://www.rtsoft.cz/)** – PHP/full-stack developer, projekty e-commerce (knihydobrovsky.cz, pepa.cz), systemy intranetowe, strony internetowe na zamówienie
 * **luty – sierpień 2011: [Swistar s.r.o.](https://www.swistar.cz/)** – aplikacja hotelowa na tablety Android
 * **2007: [Uniwersytet Zachodnioczesski](https://www.zcu.cz/)** – rozwój strony International Student Club
-* **2002 – 2004: [Szpital Tábor](https://www.nemta.cz/)** – rozwój strony intranetowej (nadal używana po 20+ latach)
+* **2002 – 2004: [Szpital Tábor](https://www.nemta.cz/)** – rozwój strony intranetowej (używana przez ponad 20 lat)
 * **2002 (5 miesięcy): [Szpital Tábor](https://www.nemta.cz/)** – stanowisko stałe w dziale IT
 
 ## Wykształcenie

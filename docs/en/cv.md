@@ -35,7 +35,7 @@
 * **2013 – 2014: [RTsoft, s.r.o.](https://www.rtsoft.cz/)** – PHP/full-stack developer, e-commerce projects (knihydobrovsky.cz, pepa.cz), intranet systems, custom web development
 * **February – August 2011: [Swistar s.r.o.](https://www.swistar.cz/)** – hotel booking app for Android tablets
 * **2007: [University of West Bohemia](https://www.zcu.cz/)** – International Student Club website development
-* **2002 – 2004: [Tábor Hospital](https://www.nemta.cz/)** – intranet web development (still in use after 20+ years)
+* **2002 – 2004: [Tábor Hospital](https://www.nemta.cz/)** – intranet web development (used for over 20 years)
 * **2002 (5 months): [Tábor Hospital](https://www.nemta.cz/)** – permanent position in IT department
 
 ## Education

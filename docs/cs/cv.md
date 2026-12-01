@@ -35,7 +35,7 @@
 * **2013 – 2014: [RTsoft, s.r.o.](https://www.rtsoft.cz/)** – PHP/full-stack vývojář, e-commerce projekty (knihydobrovsky.cz, pepa.cz), intranetové systémy, webové stránky na zakázku
 * **únor – srpen 2011: [Swistar s.r.o.](https://www.swistar.cz/)** – hotelová kniha pro tablety s OS Android
 * **2007: [Západočeská Univerzita](https://www.zcu.cz/)** – vývoj webu International Student Club
-* **2002 – 2004: [Nemocnice Tábor](https://www.nemta.cz/)** – vývoj intranetových stránek (stále používány po 20+ letech)
+* **2002 – 2004: [Nemocnice Tábor](https://www.nemta.cz/)** – vývoj intranetových stránek (používány přes 20 let)
 * **2002 (5 měsíců): [Nemocnice Tábor](https://www.nemta.cz/)** – HPP na oddělení informačních systémů
 
 ## Vzdělání
