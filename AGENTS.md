@@ -60,7 +60,7 @@ The GitHub Actions workflow automatically handles deployment when pushing to `ma
 ### CV Structure and Versions
 
 Each language has a CV file:
-- **cv.md** - Concise one-page format (~100 lines) with essential information
+- **cv.md** - one file (~100 lines) that prints on three A4 pages; when content is added, check the page count (see Print layout) and cut elsewhere instead of growing to a fourth page
 
 **Language-specific files:**
 - `docs/cs/cv.md` (Czech)
@@ -72,39 +72,36 @@ Each language has a CV file:
 - `docs/en/cv-old-2025-11-30.md`
 - `docs/pl/cv-old-2025-11-30.md`
 
-**Key sections in cv.md:**
-- Header with contact info (3 bullet points)
-- Aktuální verze CV (Current CV versions) - single line with language links
-- Profily (Profiles) - split into "IT development" and "Other"
-- Dovednosti (Skills / Umiejętności) - one bullet per domain (Backend, LLM/AI, DevOps & Cloud, Linux, Cybersecurity, Web, Databáze); merged former "Oblasti zájmu" and "Klíčové dovednosti"
-- Dovednosti v rozvoji (Skills in Development / Umiejętności w rozwoju) - single-line list of technologies currently being learned; Dovednosti must contain only proven skills, aspirational items belong here
-- Pracovní zkušenosti (Work Experience) - with "AI specialista" at end of OSVČ entry
-- Vzdělání (Education)
+**Key sections in cv.md**, in this order (most relevant for a job application first):
+
+- Header - one bullet list with no heading: name and roles, Hledám (Looking for: target positions and forms of cooperation), Kontakt, Jazyky (Languages), Profily (IT profiles only: GitHub, LinkedIn, YouTube, Docker Hub, Hugging Face), personal data, Aktuální verze CV (links to the three language versions). The roles in the first line follow the order of the positions in Hledám. The Polish version states in Jazyky that the author does not speak Polish and communicates in English at work
+- Pracovní zkušenosti (Work Experience) - reverse chronological; the two latest employers carry nested bullets with the technologies used; "AI specialista" stays at the end of the OSVČ entry. Technologies of the NTIT projects are listed for the employer as a whole, never per project
+- Dovednosti (Skills / Umiejętności) - one bullet per domain in this order: Backend, LLM/AI, DevOps & Cloud, Linux, Web, Databáze, Cybersecurity, then "V rozvoji" (In development) as the last bullet. The domain bullets contain only proven skills; aspirational items belong to "V rozvoji"
+- Vzdělání (Education) - includes the unfinished doctoral study as a single entry dated by the defended rigorous thesis (2013)
 - Výzkum (Research)
-- Absolvované kurzy (Completed Courses) - organized by categories:
-  - AI Development
-  - Cloud Architecture
-  - Cybersecurity & Networking
-- Probíhající kurzy (Ongoing Courses / Kursy w trakcie)
-- Plánované kurzy (Planned Courses) - ends with a link to the learning repo for long-term considered courses
-- Veřejné projekty (Public Projects) - with AI agent skills (kratocz/skills) first, Claude Code Plugin Marketplace second, Kratokurz third; the marketplace holds only hook-based plugins, skills such as time tracking or MikroTik audit live in kratocz/skills
-- Vybrané zkušenosti (Selected Experience / Wybrane doświadczenie)
-- Zájmy (Interests)
+- Veřejné projekty (Public Projects) - ordered by relevance: AI (kratocz/skills, Claude Code plugin marketplace, MCP Auth Per-Tool RBAC, bibcut), DevOps and Linux (Kratokurz, Ansible playbooks), games (IronHell, Godot Visibility Polygon), Tech Comparisons. The marketplace holds only hook-based plugins, skills such as time tracking or MikroTik audit live in kratocz/skills. Only the author's own repositories are listed; the one fork is MCP Auth Per-Tool RBAC
+- Vybrané zkušenosti (Selected Experience / Wybrane doświadczenie) - PHP expertise, Agile workflow, programming contests
+- Kurzy (Courses / Kursy) - one section with sub-headings AI Development, Cloud Architecture, Cybersecurity & Networking and "Probíhající a plánované" (Ongoing and planned); within a category the newest course comes first
+- Zájmy (Interests) - one line, recreational only
 - Vizitka QR kód (Business Card QR code)
+
+Lists that are not chronological put the most important item first, both the bullets and the items inside a bullet.
 
 **Important conventions:**
 - Keep all three language versions structurally identical
 - "AI specialista" / "AI specialist" / "specjalista AI" appears at end of OSVČ/Self-employed description
 - LLM/AI skills include: "AI agents, RAG, fine-tuning, Prompt Engineering, AI Interaction Design"
-- Course entries format: `**Course Name** (provider, year, hours, instructor: Name - Title, Company, [course](link)) – topics`
+- Course entries format: `**[Course Name](link)** (provider, year, hours) – topics, final project`; a final project with a public repository links to it
 - Use full YouTube URLs in project links (not shortened versions)
 - Employer and university names in Work Experience/Education link to their websites (default theme link styling on web; common.css prints all content links as plain text)
 - Maintain DRY, SOLID, Scrum in "Selected Experience" section
-- Course sections are a condensed copy of the README in [kratocz/learning](https://github.com/kratocz/learning), which is the source of truth: completed courses verbatim; ongoing and planned courses without payment details, phone-call notes or volatile run dates (an ongoing course may keep the details of the run actually taken: start and end date, weekdays, times, number of lessons, and lesson progress dated as in the learning README, e.g. "as of 21 October 2026"); long-term considered courses only via the link. Never name the company that pays for the courses, nor its people - write only "the company that pays for my courses"
+- Course sections are a condensed copy of the README in [kratocz/learning](https://github.com/kratocz/learning), which is the source of truth: completed courses keep its topics and final project word for word but drop the instructor, and the course name carries the link; an ongoing course is one line with the dates of the run actually taken and a few topics, without payment details or phone-call notes; planned and long-term considered courses, instructors and full syllabi appear only via the link to the learning repo. Never name the company that pays for the courses, nor its people - write only "the company that pays for my courses"
 
 ### Print layout (CV printed to PDF)
 
 The CV is printed from the browser, so page breaks are controlled by the `@media print` block in `docs/assets/common.css`. Firefox and Safari ignore `break-after: avoid`, so blocks are kept together by an `::after` pseudo-element that reserves space below an element with `break-inside: avoid` and gives it back with a negative margin: `h2`/`h3` reserve 5rem so a heading never ends a page, and the second-to-last list item reserves 2.5rem so the last item never starts a page alone. New keep-together rules should use the same technique.
+
+The same block also makes print compact (12mm page margins, content across the full page width, 0.62rem type, tighter headings and lists) to keep the CV within three A4 pages.
 
 To check page breaks, build the site into a temporary directory and append `@page { size: A4; }` to that copy's `assets/common.css` only (headless Chrome prints Letter by default, which moves every break). Serve it with `python3 -m http.server`, print each CV with `chrome --headless=new --no-pdf-header-footer --print-to-pdf=<out.pdf> http://127.0.0.1:<port>/<lang>/cv/` and read the first and last lines of each page with `pdftotext -f N -l N <out.pdf> -`. Check all three languages, since their text lengths differ.
 

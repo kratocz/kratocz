@@ -70,6 +70,53 @@ table {
         padding-right: 4rem;
     }
 
+    /* Compact print layout so the CV fits on three A4 pages: narrower
+       page margins, content across the full page width, smaller type
+       and tighter headings and lists. */
+    @page {
+        margin: 12mm;
+    }
+
+    .md-grid {
+        max-width: none;
+    }
+
+    .md-main__inner {
+        margin-top: 0;
+    }
+
+    .md-content__inner {
+        margin: 0;
+        padding-top: 0;
+    }
+
+    .md-typeset {
+        font-size: 0.62rem;
+    }
+
+    .md-typeset h1 {
+        margin: 0 0 0.4em;
+        font-size: 1.5em;
+    }
+
+    .md-typeset h2 {
+        margin: 0.9em 0 0.3em;
+        font-size: 1.3em;
+    }
+
+    .md-typeset h3 {
+        margin: 0.7em 0 0.2em;
+        font-size: 1.1em;
+    }
+
+    .md-typeset ul {
+        margin: 0.3em 0;
+    }
+
+    .md-typeset ul li {
+        margin-bottom: 0.15em;
+    }
+
     /* List items styling - smaller font size */
     ol li {
         font-size: 0.8em;
