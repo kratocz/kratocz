@@ -29,7 +29,7 @@
 
 ## Work Experience
 
-* **April 2026 – present: [NTIT Group s.r.o.](https://ntit.cz/)** – tech lead, DevOps engineer
+* **April – November 2026: [NTIT Group s.r.o.](https://ntit.cz/)** – tech lead, DevOps engineer
 * **2017 – April 2026: [ProfiSMS, s.r.o.](https://www.profisms.cz/)** – PHP/full-stack developer, backend services, API integration, Linux server administration, cloud deployment
 * **2015 – present: Self-employed** – web presentations and API development in PHP, Java, JavaScript, TypeScript, Linux server administration, AI specialist
 * **2013 – 2014: [RTsoft, s.r.o.](https://www.rtsoft.cz/)** – PHP/full-stack developer, e-commerce projects (knihydobrovsky.cz, pepa.cz), intranet systems, custom web development

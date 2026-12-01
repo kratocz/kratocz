@@ -29,7 +29,7 @@
 
 ## Doświadczenie zawodowe
 
-* **kwiecień 2026 – obecnie: [NTIT Group s.r.o.](https://ntit.cz/)** – tech lead, DevOps engineer
+* **kwiecień – listopad 2026: [NTIT Group s.r.o.](https://ntit.cz/)** – tech lead, DevOps engineer
 * **2017 – kwiecień 2026: [ProfiSMS, s.r.o.](https://www.profisms.cz/)** – PHP/full-stack developer, usługi backendowe, integracja API, administracja serwerów Linux, wdrożenia w chmurze
 * **2015 – obecnie: Działalność gospodarcza** – rozwój prezentacji internetowych i API w PHP, Java, JavaScript, TypeScript, administracja serwerów Linux, specjalista AI
 * **2013 – 2014: [RTsoft, s.r.o.](https://www.rtsoft.cz/)** – PHP/full-stack developer, projekty e-commerce (knihydobrovsky.cz, pepa.cz), systemy intranetowe, strony internetowe na zamówienie
