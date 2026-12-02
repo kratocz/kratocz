@@ -1,6 +1,6 @@
 # CV po polsku
 
-* **Ing. Petr Kratochvíl** – Full-stack developer, specjalista AI, DevOps engineer, Linux sysadmin
+* **Ing. Petr Kratochvíl** – full-stack developer z ponad 20-letnim doświadczeniem, DevOps engineer i administrator Linux; specjalizacja: agenci AI
 * **Szukam:** stanowiska full-stack developera, specjalisty AI, DevOps engineera, administratora Linux lub tech leada (preferuję B2B, możliwa także umowa o pracę)
 * **Kontakt:** 📧 [krato@krato.cz](mailto:krato@krato.cz) | 📱 +420776762237 | 🌍 [krato.cz](https://krato.cz)
 * **Języki:** czeski (język ojczysty), angielski (komunikacja w pracy, czytanie i pisanie dokumentacji technicznej i korespondencji); polskiego nie znam – w pracy komunikuję się po angielsku
