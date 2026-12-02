@@ -16,10 +16,10 @@
     * **CI/CD:** GitHub Actions, Docker, Trivy, cosign, automatyczne AI code review (Claude Code)
     * **Sekrety i observability:** Infisical, External Secrets Operator, Prometheus, Alertmanager, Grafana, Loki
     * **Code review aplikacji:** Python (Django, FastAPI, Celery), PostgreSQL, Valkey/Redis
-* **2017 – kwiecień 2026: [ProfiSMS, s.r.o.](https://www.profisms.cz/)** – full-stack developer (głównie PHP), DevOps engineer i sysadmin; utrzymanie i rozwój kluczowych systemów firmy obsługujących wiadomości SMS: usługi backendowe, integracja API, administracja serwerów Linux, wdrożenia w chmurze
+* **listopad 2016 – kwiecień 2026: [ProfiSMS, s.r.o.](https://www.profisms.cz/)** – full-stack developer (głównie PHP), DevOps engineer i sysadmin; utrzymanie i rozwój kluczowych systemów firmy obsługujących wiadomości SMS: usługi backendowe, integracja API, administracja serwerów Linux, wdrożenia w chmurze
     * **Technologie:** PHP, MySQL, MariaDB, Docker, Docker Swarm, GitLab CI/CD, Zabbix
 * **2015 – obecnie: Działalność gospodarcza** – rozwój prezentacji internetowych i API w PHP, Java, JavaScript, TypeScript, administracja serwerów Linux, specjalista AI
-* **2013 – 2014: [RTsoft, s.r.o.](https://www.rtsoft.cz/)** – PHP/full-stack developer, projekty e-commerce (knihydobrovsky.cz, pepa.cz), systemy intranetowe, strony internetowe na zamówienie
+* **2013, 2014 – 2015: [RTsoft, s.r.o.](https://www.rtsoft.cz/)** – PHP/full-stack developer, projekty e-commerce (knihydobrovsky.cz, pepa.cz), systemy intranetowe, strony internetowe na zamówienie
 * **luty – sierpień 2011: [Swistar s.r.o.](https://www.swistar.cz/)** – oprogramowanie na hotelowe i restauracyjne tablety z Androidem (przegląd usług hotelowych, zamawianie w restauracji)
 * **2007: [Uniwersytet Zachodnioczeski](https://www.zcu.cz/)** – rozwój strony International Student Club
 * **2002 – 2004: [Szpital Tábor](https://www.nemta.cz/)** – rozwój strony intranetowej (używana przez ponad 20 lat); w 2002 roku pięć miesięcy na etacie w dziale systemów informatycznych

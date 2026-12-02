@@ -16,10 +16,10 @@
     * **CI/CD:** GitHub Actions, Docker, Trivy, cosign, automated AI code review (Claude Code)
     * **Secrets and observability:** Infisical, External Secrets Operator, Prometheus, Alertmanager, Grafana, Loki
     * **Application code review:** Python (Django, FastAPI, Celery), PostgreSQL, Valkey/Redis
-* **2017 – April 2026: [ProfiSMS, s.r.o.](https://www.profisms.cz/)** – full-stack (mainly PHP) developer, DevOps engineer and sysadmin; maintenance and development of the company's key systems working with SMS messages: backend services, API integration, Linux server administration, cloud deployment
+* **November 2016 – April 2026: [ProfiSMS, s.r.o.](https://www.profisms.cz/)** – full-stack (mainly PHP) developer, DevOps engineer and sysadmin; maintenance and development of the company's key systems working with SMS messages: backend services, API integration, Linux server administration, cloud deployment
     * **Technologies:** PHP, MySQL, MariaDB, Docker, Docker Swarm, GitLab CI/CD, Zabbix
 * **2015 – present: Self-employed** – web presentations and API development in PHP, Java, JavaScript, TypeScript, Linux server administration, AI specialist
-* **2013 – 2014: [RTsoft, s.r.o.](https://www.rtsoft.cz/)** – PHP/full-stack developer, e-commerce projects (knihydobrovsky.cz, pepa.cz), intranet systems, custom web development
+* **2013, 2014 – 2015: [RTsoft, s.r.o.](https://www.rtsoft.cz/)** – PHP/full-stack developer, e-commerce projects (knihydobrovsky.cz, pepa.cz), intranet systems, custom web development
 * **February – August 2011: [Swistar s.r.o.](https://www.swistar.cz/)** – software for hotel and restaurant Android tablets (hotel services overview, restaurant ordering)
 * **2007: [University of West Bohemia](https://www.zcu.cz/)** – International Student Club website development
 * **2002 – 2004: [Tábor Hospital](https://www.nemta.cz/)** – intranet web development (used for over 20 years); in 2002 five months as a full-time employee in the information systems department
