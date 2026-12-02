@@ -1,7 +1,7 @@
 # CV v češtině
 
 * **Ing. Petr Kratochvíl** – full-stack vývojář s 20+ lety praxe, DevOps engineer a linuxový sysadmin, se zaměřením na AI agenty
-* **Hledám:** pozici full-stack vývojáře, AI specialisty, DevOps engineera, linuxového sysadmina nebo tech leada (preferuji spolupráci na IČO, možný je i HPP)
+* **Hledám:** pozici full-stack vývojáře, AI specialisty, DevOps engineera, linuxového sysadmina nebo tech leada (preferuji spolupráci na IČO, možný je i HPP); v Česku, na místě i na dálku; nastoupit mohu ihned
 * **Kontakt:** 📧 [krato@krato.cz](mailto:krato@krato.cz) | 📱 +420776762237 | 🌍 [krato.cz](https://krato.cz)
 * **Jazyky:** čeština (rodilý mluvčí), angličtina (domluvím se, čtu a píši technickou dokumentaci i pracovní komunikaci)
 * **Profily:** 🐙 [GitHub](https://github.com/kratocz), 👨‍💼 [LinkedIn](https://www.linkedin.com/in/kratocz/), ▶️ [YouTube](https://www.youtube.com/@kratocz), 🐳 [Docker Hub](https://hub.docker.com/u/krato), 🤗 [Hugging Face](https://huggingface.co/kratocz)
