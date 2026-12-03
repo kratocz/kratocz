@@ -35,17 +35,6 @@
 * **Cyberbezpieczeństwo:** bezpieczeństwo aplikacji LLM (prompt injection, guardrails, threat modeling, red teaming z PyRIT i garak), testy penetracyjne, etyczny hacking, Kali Linux, Nmap, OpenVAS, Metasploit
 * **W rozwoju:** Laravel, Symfony, MLOps, Azure, GCP, microservices, Godot 4, Unreal Engine 5
 
-## Wykształcenie
-
-* **2013: [Uniwersytet Zachodnioczeski w Pilźnie](https://www.zcu.cz/)** – obroniona praca rygorystyczna w ramach studiów doktoranckich (od 2007, nieukończone), patrz Badania
-* **2002 – 2007: [Uniwersytet Zachodnioczeski w Pilźnie](https://www.zcu.cz/)** – Ing., Informatyka i Techniki Obliczeniowe, specjalizacja Systemy Rozproszone, 2 lata stypendium za wyniki w nauce
-* **1997 – 2001: [SPŠ a VOŠ Písek](https://www.sps-pi.cz/)** – szkoła elektrotechniczna: komputery elektroniczne
-
-## Badania
-
-* **Prototyp sieci neuronowej typu spiking (2014):** implementacja na GPU w CUDA (CUDAfy.net) z wizualizacją propagacji potencjału; demo: [youtube.com/watch?v=gGi28vx0NdQ](https://www.youtube.com/watch?v=gGi28vx0NdQ)
-* **Praca rygorystyczna (pomyślnie obroniona 2013):** agentowe środowisko symulacyjne dla AGI (wirtualne środowisko z agentami; przechowywanie scenariuszy i wyszukiwanie wiedzy); abstrakt + pełny tekst: [dspace.zcu.cz/items/d2bd3155-a7a7-4f88-9250-a859a7824d37](https://dspace.zcu.cz/items/d2bd3155-a7a7-4f88-9250-a859a7824d37)
-
 ## Projekty publiczne
 
 * **Skille dla agentów AI** – zestaw skilli dla Claude Code, Codex, Antigravity CLI i innych agentów (code review, śledzenie czasu, audyt MikroTik, second opinion, retrospektywy): [github.com/kratocz/skills](https://github.com/kratocz/skills)
@@ -63,6 +52,17 @@
 * **Ekspertyza PHP:** frameworki (Nette), systemy szablonów (Latte, Smarty), DRY, SOLID, typy projektów (Backend API, prezentacje internetowe, systemy intranetowe, REST API, e-commerce, interfejsy administracyjne), kluczowe projekty (ProfiSMS - odbiór SMS przez API, usługi backendowe, cloud; RTsoft - knihydobrovsky.cz, pepa.cz)
 * **Agile workflow:** codzienne spotkania Scrum wideo po angielsku, zarządzanie projektami (ClickUp/Jira), kontrola wersji i CI/CD (GitLab, GitHub), rozwój (IntelliJ IDEA Ultimate, Claude Code)
 * **Konkursy programistyczne:** ACM ICPC – reprezentacja Czech w rundzie europejskiej w Budapeszcie (2005, 2006), rundzie ogólnokrajowej w Pradze (2004–2006), reprezentacja w rundzie regionalnej (České Budějovice) i ogólnokrajowej (Mladá Boleslav, 1997) podczas szkoły podstawowej i średniej
+
+## Wykształcenie
+
+* **2013: [Uniwersytet Zachodnioczeski w Pilźnie](https://www.zcu.cz/)** – obroniona praca rygorystyczna w ramach studiów doktoranckich (od 2007, nieukończone), patrz Badania
+* **2002 – 2007: [Uniwersytet Zachodnioczeski w Pilźnie](https://www.zcu.cz/)** – Ing., Informatyka i Techniki Obliczeniowe, specjalizacja Systemy Rozproszone, 2 lata stypendium za wyniki w nauce
+* **1997 – 2001: [SPŠ a VOŠ Písek](https://www.sps-pi.cz/)** – szkoła elektrotechniczna: komputery elektroniczne
+
+## Badania
+
+* **Prototyp sieci neuronowej typu spiking (2014):** implementacja na GPU w CUDA (CUDAfy.net) z wizualizacją propagacji potencjału; demo: [youtube.com/watch?v=gGi28vx0NdQ](https://www.youtube.com/watch?v=gGi28vx0NdQ)
+* **Praca rygorystyczna (pomyślnie obroniona 2013):** agentowe środowisko symulacyjne dla AGI (wirtualne środowisko z agentami; przechowywanie scenariuszy i wyszukiwanie wiedzy); abstrakt + pełny tekst: [dspace.zcu.cz/items/d2bd3155-a7a7-4f88-9250-a859a7824d37](https://dspace.zcu.cz/items/d2bd3155-a7a7-4f88-9250-a859a7824d37)
 
 ## Kursy
 

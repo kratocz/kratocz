@@ -35,17 +35,6 @@
 * **Cybersecurity:** LLM application security (prompt injection, guardrails, threat modeling, red teaming with PyRIT and garak), penetration testing, ethical hacking, Kali Linux, Nmap, OpenVAS, Metasploit
 * **In development:** Laravel, Symfony, MLOps, Azure, GCP, microservices, Godot 4, Unreal Engine 5
 
-## Education
-
-* **2013: [University of West Bohemia in Pilsen](https://www.zcu.cz/)** – rigorous thesis defended as part of doctoral studies (from 2007, not completed), see Research
-* **2002 – 2007: [University of West Bohemia in Pilsen](https://www.zcu.cz/)** – Ing., Computer Science and Computer Engineering, specialization in Distributed Systems, 2 years merit scholarship
-* **1997 – 2001: [Secondary Technical School Písek](https://www.sps-pi.cz/)** – electrical engineering, field: electrical computers
-
-## Research
-
-* **Spiking Neural Network prototype (2014):** GPU implementation in CUDA (CUDAfy.net) with visualization of action potential propagation; demo: [youtube.com/watch?v=gGi28vx0NdQ](https://www.youtube.com/watch?v=gGi28vx0NdQ)
-* **Rigorous thesis (successfully defended 2013):** agent-based simulation environment for AGI (virtual world with agents; scenario storage and knowledge retrieval); abstract + fulltext: [dspace.zcu.cz/items/d2bd3155-a7a7-4f88-9250-a859a7824d37](https://dspace.zcu.cz/items/d2bd3155-a7a7-4f88-9250-a859a7824d37)
-
 ## Public Projects
 
 * **AI Agent Skills** – skill collection for Claude Code, Codex, Antigravity CLI and other agents (code review, time tracking, MikroTik audit, second opinion, retrospectives): [github.com/kratocz/skills](https://github.com/kratocz/skills)
@@ -63,6 +52,17 @@
 * **PHP expertise:** frameworks (Nette), template systems (Latte, Smarty), DRY, SOLID, project types (Backend API, web presentations, intranet systems, REST API, e-commerce, admin interfaces), key projects (ProfiSMS - SMS reception via API, backend services, cloud; RTsoft - knihydobrovsky.cz, pepa.cz)
 * **Agile workflow:** daily Scrum video meetings in English, project management (ClickUp/Jira), version control and CI/CD (GitLab, GitHub), development (IntelliJ IDEA Ultimate, Claude Code)
 * **Programming contests:** ACM ICPC – Czech Republic representation at European round in Budapest (2005, 2006), nationwide round in Prague (2004–2006), regional (České Budějovice) and nationwide round (Mladá Boleslav, 1997) during elementary and high school
+
+## Education
+
+* **2013: [University of West Bohemia in Pilsen](https://www.zcu.cz/)** – rigorous thesis defended as part of doctoral studies (from 2007, not completed), see Research
+* **2002 – 2007: [University of West Bohemia in Pilsen](https://www.zcu.cz/)** – Ing., Computer Science and Computer Engineering, specialization in Distributed Systems, 2 years merit scholarship
+* **1997 – 2001: [Secondary Technical School Písek](https://www.sps-pi.cz/)** – electrical engineering, field: electrical computers
+
+## Research
+
+* **Spiking Neural Network prototype (2014):** GPU implementation in CUDA (CUDAfy.net) with visualization of action potential propagation; demo: [youtube.com/watch?v=gGi28vx0NdQ](https://www.youtube.com/watch?v=gGi28vx0NdQ)
+* **Rigorous thesis (successfully defended 2013):** agent-based simulation environment for AGI (virtual world with agents; scenario storage and knowledge retrieval); abstract + fulltext: [dspace.zcu.cz/items/d2bd3155-a7a7-4f88-9250-a859a7824d37](https://dspace.zcu.cz/items/d2bd3155-a7a7-4f88-9250-a859a7824d37)
 
 ## Courses
 

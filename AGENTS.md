@@ -77,10 +77,10 @@ Each language has a CV file:
 - Header - one bullet list with no heading: name and roles, Hledám (Looking for: target positions, forms of cooperation, location with on-site or remote work, availability), Kontakt, Jazyky (Languages), Profily (IT profiles only: GitHub, LinkedIn, YouTube, Docker Hub, Hugging Face), personal data, Aktuální verze CV (links to the three language versions). The first line says who the author is (full-stack developer with the years of experience, DevOps engineer and Linux sysadmin, focus on AI agents) and does not repeat the list of target positions, which belongs to Hledám. The Polish version states in Jazyky that the author does not speak Polish and communicates in English at work
 - Pracovní zkušenosti (Work Experience) - reverse chronological; the two latest employers carry nested bullets with the technologies used; "AI specialista" stays at the end of the OSVČ entry. Technologies of the NTIT projects are listed for the employer as a whole, never per project
 - Dovednosti (Skills / Umiejętności) - one bullet per domain in this order: Backend, LLM/AI, DevOps & Cloud, Linux, Web, Databáze, Cybersecurity, then "V rozvoji" (In development) as the last bullet. The domain bullets contain only proven skills; aspirational items belong to "V rozvoji"
-- Vzdělání (Education) - includes the unfinished doctoral study as a single entry dated by the defended rigorous thesis (2013)
-- Výzkum (Research)
 - Veřejné projekty (Public Projects) - ordered by relevance: AI (kratocz/skills, Claude Code plugin marketplace, MCP Auth Per-Tool RBAC, bibcut), DevOps and Linux (Kratokurz, Ansible playbooks), games (IronHell, Godot Visibility Polygon), Tech Comparisons. The marketplace holds only hook-based plugins, skills such as time tracking or MikroTik audit live in kratocz/skills. Only the author's own repositories are listed; the one fork is MCP Auth Per-Tool RBAC
 - Vybrané zkušenosti (Selected Experience / Wybrane doświadczenie) - PHP expertise, Agile workflow, programming contests
+- Vzdělání (Education) - includes the unfinished doctoral study as a single entry dated by the defended rigorous thesis (2013)
+- Výzkum (Research)
 - Kurzy (Courses / Kursy) - one section with sub-headings AI Development, Cloud Architecture, Cybersecurity & Networking and "Probíhající a plánované" (Ongoing and planned); within a category the newest course comes first
 - Zájmy (Interests) - one line, recreational only
 - Vizitka QR kód (Business Card QR code)

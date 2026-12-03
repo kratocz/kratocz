@@ -35,17 +35,6 @@
 * **Cybersecurity:** bezpečnost LLM aplikací (prompt injection, guardrails, threat modeling, red teaming s PyRIT a garak), penetrační testování, etický hacking, Kali Linux, Nmap, OpenVAS, Metasploit
 * **V rozvoji:** Laravel, Symfony, MLOps, Azure, GCP, microservices, Godot 4, Unreal Engine 5
 
-## Vzdělání
-
-* **2013: [Západočeská univerzita v Plzni](https://www.zcu.cz/)** – obhájená rigorózní práce v rámci doktorského studia (od 2007, nedokončeno), viz Výzkum
-* **2002 – 2007: [Západočeská univerzita v Plzni](https://www.zcu.cz/)** – Ing., Informatika a výpočetní technika, specializace Distribuované systémy, 2 roky prospěchové stipendium
-* **1997 – 2001: [SPŠ a VOŠ Písek](https://www.sps-pi.cz/)** – elektrotechnická průmyslová škola, obor el. počítače
-
-## Výzkum
-
-* **Prototyp spiking neural network (2014):** implementace na GPU v CUDA (CUDAfy.net) s vizualizací šíření akčního potenciálu; ukázka: [youtube.com/watch?v=gGi28vx0NdQ](https://www.youtube.com/watch?v=gGi28vx0NdQ)
-* **Rigorózní práce (úspěšně obhájeno 2013):** agentní simulační prostředí pro AGI (virtuální prostředí s agenty; ukládání scénářů a vyhledávání znalostí); abstrakt + fulltext: [dspace.zcu.cz/items/d2bd3155-a7a7-4f88-9250-a859a7824d37](https://dspace.zcu.cz/items/d2bd3155-a7a7-4f88-9250-a859a7824d37)
-
 ## Veřejné projekty
 
 * **Skilly pro AI agenty** – sada skillů pro Claude Code, Codex, Antigravity CLI a další agenty (code review, tracking času, MikroTik audit, second opinion, retrospektivy): [github.com/kratocz/skills](https://github.com/kratocz/skills)
@@ -63,6 +52,17 @@
 * **PHP expertise:** frameworky (Nette), template systémy (Latte, Smarty), DRY, SOLID, typy projektů (Backend API, webové prezentace, intranetové systémy, REST API, e-commerce, administrační rozhraní), klíčové projekty (ProfiSMS - příjem SMS přes API, backendové služby, cloud; RTsoft - knihydobrovsky.cz, pepa.cz)
 * **Agilní workflow:** denní Scrum videomeetingy v angličtině, projektové řízení (ClickUp/Jira), verzování a CI/CD (GitLab, GitHub), vývoj (IntelliJ IDEA Ultimate, Claude Code)
 * **Programátorské soutěže:** ACM ICPC – reprezentace ČR na evropském kole v Budapešti (2005, 2006), celostátním kole v Praze (2004–2006), reprezentace na krajském (České Budějovice) a celostátním kole (Mladá Boleslav, 1997) během základní a střední školy
+
+## Vzdělání
+
+* **2013: [Západočeská univerzita v Plzni](https://www.zcu.cz/)** – obhájená rigorózní práce v rámci doktorského studia (od 2007, nedokončeno), viz Výzkum
+* **2002 – 2007: [Západočeská univerzita v Plzni](https://www.zcu.cz/)** – Ing., Informatika a výpočetní technika, specializace Distribuované systémy, 2 roky prospěchové stipendium
+* **1997 – 2001: [SPŠ a VOŠ Písek](https://www.sps-pi.cz/)** – elektrotechnická průmyslová škola, obor el. počítače
+
+## Výzkum
+
+* **Prototyp spiking neural network (2014):** implementace na GPU v CUDA (CUDAfy.net) s vizualizací šíření akčního potenciálu; ukázka: [youtube.com/watch?v=gGi28vx0NdQ](https://www.youtube.com/watch?v=gGi28vx0NdQ)
+* **Rigorózní práce (úspěšně obhájeno 2013):** agentní simulační prostředí pro AGI (virtuální prostředí s agenty; ukládání scénářů a vyhledávání znalostí); abstrakt + fulltext: [dspace.zcu.cz/items/d2bd3155-a7a7-4f88-9250-a859a7824d37](https://dspace.zcu.cz/items/d2bd3155-a7a7-4f88-9250-a859a7824d37)
 
 ## Kurzy
 
