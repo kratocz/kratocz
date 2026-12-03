@@ -84,7 +84,7 @@
 * **[AI Application Security](https://robotdreams.cz/course/938-bezpecnost-ai-aplikaci)** (robot_dreams, 2026, 18h; instructor: Tomáš Kubica, Microsoft) – securing LLM applications (chatbots, RAG, agents), prompt injection and guardrails, threat modeling, red teaming (PyRIT, garak), security testing in CI/CD, AI supply chain, EU AI Act, NIST AI RMF, final project awarded full marks (certificate of successful completion)
 * **[Offensive Security and Red Teaming in Practice](https://robotdreams.cz/course/331-stan-se-etickym-hackerem)** (robot_dreams, 2026, 18h; instructor: Petr Váchal, BEMOP) – OSINT, service enumeration, password attacks, vulnerability exploitation, privilege escalation, Active Directory hacking, LOTL techniques, custom malware, C2 frameworks, pivoting, web application testing, AI in hacking
 * **[Practical Penetration Testing](https://robotdreams.cz/course/455-penetration-tester)** (robot_dreams, 2025, 18h; instructor: Patrik Žák, SYSNETSHIELD) – Kali Linux, Nmap, OpenVAS, Metasploit, ZAP, phishing, bruteforcing, reverse shell, privilege escalation, reporting
-* **CCNA 1-4** (Cisco Networking Academy, 2006) – network technologies, routing, switching
+* **CCNA 1–4 courses** (Cisco Networking Academy, 2006) – network technologies, routing, switching; passed all 4 final exams
 
 ### Ongoing and planned
 

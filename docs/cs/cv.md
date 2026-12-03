@@ -84,7 +84,7 @@
 * **[Bezpečnost AI aplikací](https://robotdreams.cz/course/938-bezpecnost-ai-aplikaci)** (robot_dreams, 2026, 18h; lektor: Tomáš Kubica, Microsoft) – zabezpečení LLM aplikací (chatboty, RAG, agenti), prompt injection a guardrails, threat modeling, red teaming (PyRIT, garak), bezpečnostní testy v CI/CD, AI supply chain, EU AI Act, NIST AI RMF, závěrečný projekt hodnocen plným počtem bodů (certifikát o úspěšném absolvování)
 * **[Ofenzivní bezpečnost a Red Teaming v praxi](https://robotdreams.cz/course/331-stan-se-etickym-hackerem)** (robot_dreams, 2026, 18h; lektor: Petr Váchal, BEMOP) – OSINT, enumerace služeb, útoky na hesla, exploitace zranitelností, eskalace oprávnění, Active Directory hacking, LOTL techniky, vlastní malware, C2 frameworky, pivoting, testování webových aplikací, AI v hackingu
 * **[Penetrační testování prakticky](https://robotdreams.cz/course/455-penetration-tester)** (robot_dreams, 2025, 18h; lektor: Patrik Žák, SYSNETSHIELD) – Kali Linux, Nmap, OpenVAS, Metasploit, ZAP, phishing, bruteforcing, reverse shell, privilege escalation, reporting
-* **CCNA 1-4** (Cisco Networking Academy, 2006) – síťové technologie, routing, switching
+* **Kurzy CCNA 1–4** (Cisco Networking Academy, 2006) – síťové technologie, routing, switching; všechny 4 závěrečné zkoušky složeny
 
 ### Probíhající a plánované
 
