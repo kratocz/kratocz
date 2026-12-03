@@ -18,8 +18,9 @@
     * **Code review aplikací:** Python (Django, FastAPI, Celery), PostgreSQL, Valkey/Redis
 * **listopad 2016 – duben 2026: [ProfiSMS, s.r.o.](https://www.profisms.cz/)** – full-stack (hlavně PHP) vývojář, DevOps engineer a sysadmin; údržba a rozvoj klíčových firemních systémů pracujících s SMS zprávami: backendové služby, API integrace, administrace linuxových serverů, cloud deployment
     * **Technologie:** PHP, MySQL, MariaDB, Docker, Docker Swarm, GitLab CI/CD, Zabbix
+* **listopad – prosinec 2015: [Košík.cz s.r.o.](https://www.kosik.cz/)** (tehdy Košík Retail s.r.o.) – PHP vývojář na plný úvazek (na IČO); online supermarket: košík, objednávky, katalog produktů, vyhledávání (Elasticsearch), PHP (Nette)
 * **2015 – dosud: OSVČ** – vývoj webových prezentací a API v PHP, Java, JavaScript, TypeScript, administrace linuxových serverů, AI specialista
-* **2013, 2014 – 2015: [RTsoft, s.r.o.](https://www.rtsoft.cz/)** – PHP/full-stack vývojář, e-commerce projekty (knihydobrovsky.cz, pepa.cz), intranetové systémy, webové stránky na zakázku
+* **2013, 2014 – 2015: [RTsoft, s.r.o.](https://www.rtsoft.cz/)** – PHP/full-stack vývojář, podíl na projektech knihydobrovsky.cz a pepa.cz, intranetové systémy, webové stránky na zakázku
 * **únor – srpen 2011: [Swistar s.r.o.](https://www.swistar.cz/)** – aplikace pro hotelové a restaurační tablety s OS Android (přehled hotelových služeb, objednávání v restauraci)
 * **2007: [Západočeská univerzita](https://www.zcu.cz/)** – vývoj webu International Student Club
 * **2002 – 2004: [Nemocnice Tábor](https://www.nemta.cz/)** – vývoj intranetových stránek (používány přes 20 let); v roce 2002 pět měsíců HPP na oddělení informačních systémů
