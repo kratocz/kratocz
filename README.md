@@ -21,9 +21,15 @@ I specialize in working with PHP, Docker, AI technologies, and Btrfs, focusing o
 
 ## Public Projects
 
-- 🔌 **Claude Code Plugins** - Plugin marketplace for Claude Code (time tracker, MikroTik audit, second opinion, desktop notifications, session log): [GitHub Repo](https://github.com/kratocz/claude-plugins)
+- 🧠 **AI Agent Skills** - Skill collection for Claude Code, Codex, Antigravity CLI and other agents (code review, time tracking, MikroTik audit, second opinion, retrospectives): [GitHub Repo](https://github.com/kratocz/skills)
+- 🔌 **Claude Code Plugins** - Marketplace of hook-based plugins for Claude Code (desktop notifications, session log, session state in tmux): [GitHub Repo](https://github.com/kratocz/claude-plugins)
+- 🔐 **MCP Auth Per-Tool RBAC** - Extension of an MCP server authorization tutorial with per-tool RBAC (Keycloak, OAuth 2.0), a FastMCP migration and tests: [GitHub Repo](https://github.com/kratocz/mcp-auth-step-by-step/tree/feature/per-tool-rbac/docs)
+- 🚴 **bibcut** - Finds riders in race footage by their start number and produces YouTube timestamps and ffmpeg cuts (Python): [GitHub Repo](https://github.com/kratocz/bibcut)
 - 🐧 **Kratokurz** - YouTube tutorials about Docker, Btrfs and Linux administration (in Czech): [YouTube Playlist](https://youtube.com/playlist?list=PLaudh7Uy_4tV-xpzPtFln51tNqA7nLJ_x)
-- 🔐 **MCP Auth Per-Tool RBAC** - Tutorial implementation of MCP server authorization with Keycloak and OAuth 2.0: [GitHub Repo](https://github.com/kratocz/mcp-auth-step-by-step/tree/feature/per-tool-rbac/docs)
+- ⚙️ **Ansible playbooks** - The playbooks I use for my Linux servers and desktops (Debian, SUSE): [GitHub Repo](https://github.com/kratocz/ansible-my-playbooks)
+- 🎮 **IronHell** - My own top-down boomer shooter in Godot 4 for Android and iOS (alpha, also playable in the browser): [ironhell.krato.cz](https://ironhell.krato.cz)
+- 👁️ **Godot Visibility Polygon** - 2D visibility polygon (isovist) for Godot 4 for fog of war, 2D lighting and line of sight: [GitHub Repo](https://github.com/kratocz/godot-visibility-polygon)
+- ⚖️ **Tech Comparisons** - Dated technology comparisons that end with a verdict for a concrete context: [GitHub Repo](https://github.com/kratocz/tech-comparisons)
 
 ## Curriculum Vitae (CV)
 

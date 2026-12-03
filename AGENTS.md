@@ -10,7 +10,7 @@ This is a personal website for Petr Kratochvíl built with MkDocs Material. The 
 
 - **Framework**: MkDocs with Material theme
 - **Content**: Markdown files in `/docs/` directory
-- **Multilingual**: Czech (`cs/`) and English (`en/`) versions
+- **Multilingual**: Czech (`cs/`), English (`en/`) and Polish (`pl/`) versions
 - **Deployment**: Automated GitHub Actions workflow for GitHub Pages
 - **Package Management**: Poetry for Python dependencies
 
@@ -46,6 +46,7 @@ The GitHub Actions workflow automatically handles deployment when pushing to `ma
 ├── overrides/           # Custom MkDocs theme overrides
 ├── mkdocs.yml           # MkDocs configuration
 ├── pyproject.toml       # Poetry configuration
+├── scripts/print-cv.sh  # Print check: CV page count in all three languages
 └── dev                  # Development server script
 ```
 
@@ -88,6 +89,9 @@ Each language has a CV file:
 Lists that are not chronological put the most important item first, both the bullets and the items inside a bullet.
 
 **Important conventions:**
+
+These record the author's decisions. An agent that wants to add a convention from its own editorial choice (for example a cut made to save space) asks first instead of writing it here.
+
 - Keep all three language versions structurally identical
 - "AI specialista" / "AI specialist" / "specjalista AI" appears at end of OSVČ/Self-employed description
 - LLM/AI skills include: "AI agents, RAG, fine-tuning, Prompt Engineering, AI Interaction Design"
@@ -95,6 +99,7 @@ Lists that are not chronological put the most important item first, both the bul
 - Use full YouTube URLs in project links (not shortened versions)
 - Employer and university names in Work Experience/Education link to their websites (default theme link styling on web; common.css prints all content links as plain text)
 - Maintain DRY, SOLID, Scrum in "Selected Experience" section
+- Write only experience the author has confirmed and can expand on in an interview; when the origin of a claim is unclear, ask instead of keeping or embellishing it
 - Course sections are a condensed copy of the README in [kratocz/learning](https://github.com/kratocz/learning), which is the source of truth: completed courses keep its topics and final project word for word, give the instructor with name and company only (without job title), and the course name carries the link; an ongoing course is one line with the dates of the run actually taken and a few topics, without payment details or phone-call notes; planned and long-term considered courses and full syllabi appear only via the link to the learning repo. Never name the company that pays for the courses, nor its people - write only "the company that pays for my courses"
 
 ### Print layout (CV printed to PDF)
@@ -103,7 +108,7 @@ The CV is printed from the browser, so page breaks are controlled by the `@media
 
 The same block also makes print compact (12mm page margins, content across the full page width, 0.62rem type, tighter headings and lists) to keep the CV within three A4 pages.
 
-To check page breaks, build the site into a temporary directory and append `@page { size: A4; }` to that copy's `assets/common.css` only (headless Chrome prints Letter by default, which moves every break). Serve it with `python3 -m http.server`, print each CV with `chrome --headless=new --no-pdf-header-footer --print-to-pdf=<out.pdf> http://127.0.0.1:<port>/<lang>/cv/` and read the first and last lines of each page with `pdftotext -f N -l N <out.pdf> -`. Check all three languages, since their text lengths differ.
+`scripts/print-cv.sh [output-dir]` runs the whole check below for all three languages and prints the page count and the first and last line of each page. To check page breaks, build the site into a temporary directory and append `@page { size: A4; }` to that copy's `assets/common.css` only (headless Chrome prints Letter by default, which moves every break). Serve it with `python3 -m http.server`, print each CV with `chrome --headless=new --no-pdf-header-footer --print-to-pdf=<out.pdf> http://127.0.0.1:<port>/<lang>/cv/` and read the first and last lines of each page with `pdftotext -f N -l N <out.pdf> -`. Check all three languages, since their text lengths differ.
 
 ## Deployment
 
