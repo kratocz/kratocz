@@ -49,7 +49,7 @@
 
 ## Vybrané zkušenosti
 
-* **PHP expertise:** frameworky (Nette), template systémy (Latte, Smarty), DRY, SOLID, typy projektů (Backend API, webové prezentace, intranetové systémy, REST API, e-commerce, administrační rozhraní), klíčové projekty (ProfiSMS - příjem SMS přes API, backendové služby, cloud; RTsoft - knihydobrovsky.cz, pepa.cz)
+* **PHP expertise:** Nette, Latte i Smarty, DRY a SOLID; webové prezentace, administrační rozhraní, intranetové systémy, e-commerce a backendová API
 * **Agilní workflow:** denní Scrum videomeetingy v angličtině, projektové řízení (ClickUp/Jira), verzování a CI/CD (GitLab, GitHub), vývoj (IntelliJ IDEA Ultimate, Claude Code)
 * **Programátorské soutěže:** ACM ICPC – reprezentace ČR na evropském kole v Budapešti (2005, 2006), celostátním kole v Praze (2004–2006), reprezentace na krajském (České Budějovice) a celostátním kole (Mladá Boleslav, 1997) během základní a střední školy
 

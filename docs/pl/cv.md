@@ -49,7 +49,7 @@
 
 ## Wybrane doświadczenie
 
-* **Ekspertyza PHP:** frameworki (Nette), systemy szablonów (Latte, Smarty), DRY, SOLID, typy projektów (Backend API, prezentacje internetowe, systemy intranetowe, REST API, e-commerce, interfejsy administracyjne), kluczowe projekty (ProfiSMS - odbiór SMS przez API, usługi backendowe, cloud; RTsoft - knihydobrovsky.cz, pepa.cz)
+* **Ekspertyza PHP:** Nette, Latte i Smarty, DRY i SOLID; prezentacje internetowe, interfejsy administracyjne, systemy intranetowe, e-commerce i backendowe API
 * **Agile workflow:** codzienne spotkania Scrum wideo po angielsku, zarządzanie projektami (ClickUp/Jira), kontrola wersji i CI/CD (GitLab, GitHub), rozwój (IntelliJ IDEA Ultimate, Claude Code)
 * **Konkursy programistyczne:** ACM ICPC – reprezentacja Czech w rundzie europejskiej w Budapeszcie (2005, 2006), rundzie ogólnokrajowej w Pradze (2004–2006), reprezentacja w rundzie regionalnej (České Budějovice) i ogólnokrajowej (Mladá Boleslav, 1997) podczas szkoły podstawowej i średniej
 
