@@ -68,27 +68,27 @@
 
 ### AI Development
 
-* **[AI Architecture in Practice](https://robotdreams.cz/course/914-ai-architektura-v-praxi)** (robot_dreams, 2026, 22h) – AI systems architecture, AI assistants in design (Cursor, Claude Code), ADR, data layer and RAG, agent systems, memory and durable execution, hybrid orchestration, AI security, LLM gateway and routing, cost management, observability, CI/CD, final project: architecture document of own AI system
-* **[Advanced AI Applications](https://robotdreams.cz/course/706-pokrocile-ai-aplikace)** (robot_dreams, 2025, 20h) – AI agents in production, MCP, OAuth, RBAC, Keycloak, final project: MCP Auth Per-Tool RBAC
-* **[AI Agents](https://robotdreams.cz/course/567-ai-agents)** (robot_dreams, 2025, 22h) – AI API, MCP, n8n, LangChain/LangGraph, Semantic Kernel, Autogen, reinforcement learning, final project: [Local AI Coder](https://github.com/kratocz/localaicoder)
-* **[AI Developer](https://robotdreams.cz/course/287-t6-ai-developer)** (robot_dreams, 2025, 24h) – neural networks, prompt engineering, fine-tuning, HuggingFace, LangChain, RAG, final project: [Sys Alert Tuner](https://github.com/kratocz/sys-alert-tuner)
-* **[Computer Vision](https://robotdreams.cz/course/323-computer-vision)** (robot_dreams, 2025, 24h) – digital image processing, morphological operations, spectral transformations, neural networks, OpenCV
+* **[AI Architecture in Practice](https://robotdreams.cz/course/914-ai-architektura-v-praxi)** (robot_dreams, 2026, 22h; instructor: Josef Večerník, Make.com) – AI systems architecture, AI assistants in design (Cursor, Claude Code), ADR, data layer and RAG, agent systems, memory and durable execution, hybrid orchestration, AI security, LLM gateway and routing, cost management, observability, CI/CD, final project: architecture document of own AI system
+* **[Advanced AI Applications](https://robotdreams.cz/course/706-pokrocile-ai-aplikace)** (robot_dreams, 2025, 20h; instructor: Tomáš Kubica, Microsoft) – AI agents in production, MCP, OAuth, RBAC, Keycloak, final project: MCP Auth Per-Tool RBAC
+* **[AI Agents](https://robotdreams.cz/course/567-ai-agents)** (robot_dreams, 2025, 22h; instructor: Lukáš Kellerstein, Microsoft) – AI API, MCP, n8n, LangChain/LangGraph, Semantic Kernel, Autogen, reinforcement learning, final project: [Local AI Coder](https://github.com/kratocz/localaicoder)
+* **[AI Developer](https://robotdreams.cz/course/287-t6-ai-developer)** (robot_dreams, 2025, 24h; instructor: Lukáš Kellerstein, Microsoft) – neural networks, prompt engineering, fine-tuning, HuggingFace, LangChain, RAG, final project: [Sys Alert Tuner](https://github.com/kratocz/sys-alert-tuner)
+* **[Computer Vision](https://robotdreams.cz/course/323-computer-vision)** (robot_dreams, 2025, 24h; instructor: Jakub Klus, Thermo Fisher Scientific) – digital image processing, morphological operations, spectral transformations, neural networks, OpenCV
 
 ### Cloud Architecture
 
-* **[Cloud Architect](https://robotdreams.cz/course/412-cloud-architect)** (robot_dreams, 2025, 21h) – cloud architecture, Kubernetes, monitoring, IaC, CI/CD, disaster recovery, final project: Ceph+Kubernetes cluster
+* **[Cloud Architect](https://robotdreams.cz/course/412-cloud-architect)** (robot_dreams, 2025, 21h; instructor: Tomáš Kubica, Microsoft) – cloud architecture, Kubernetes, monitoring, IaC, CI/CD, disaster recovery, final project: Ceph+Kubernetes cluster
 
 ### Cybersecurity & Networking
 
-* **[AI Application Security](https://robotdreams.cz/course/938-bezpecnost-ai-aplikaci)** (robot_dreams, 2026, 18h) – securing LLM applications (chatbots, RAG, agents), prompt injection and guardrails, threat modeling, red teaming (PyRIT, garak), security testing in CI/CD, AI supply chain, EU AI Act, NIST AI RMF, final project awarded full marks (certificate of successful completion)
-* **[Offensive Security and Red Teaming in Practice](https://robotdreams.cz/course/331-stan-se-etickym-hackerem)** (robot_dreams, 2026, 18h) – OSINT, service enumeration, password attacks, vulnerability exploitation, privilege escalation, Active Directory hacking, LOTL techniques, custom malware, C2 frameworks, pivoting, web application testing, AI in hacking
-* **[Practical Penetration Testing](https://robotdreams.cz/course/455-penetration-tester)** (robot_dreams, 2025, 18h) – Kali Linux, Nmap, OpenVAS, Metasploit, ZAP, phishing, bruteforcing, reverse shell, privilege escalation, reporting
+* **[AI Application Security](https://robotdreams.cz/course/938-bezpecnost-ai-aplikaci)** (robot_dreams, 2026, 18h; instructor: Tomáš Kubica, Microsoft) – securing LLM applications (chatbots, RAG, agents), prompt injection and guardrails, threat modeling, red teaming (PyRIT, garak), security testing in CI/CD, AI supply chain, EU AI Act, NIST AI RMF, final project awarded full marks (certificate of successful completion)
+* **[Offensive Security and Red Teaming in Practice](https://robotdreams.cz/course/331-stan-se-etickym-hackerem)** (robot_dreams, 2026, 18h; instructor: Petr Váchal, BEMOP) – OSINT, service enumeration, password attacks, vulnerability exploitation, privilege escalation, Active Directory hacking, LOTL techniques, custom malware, C2 frameworks, pivoting, web application testing, AI in hacking
+* **[Practical Penetration Testing](https://robotdreams.cz/course/455-penetration-tester)** (robot_dreams, 2025, 18h; instructor: Patrik Žák, SYSNETSHIELD) – Kali Linux, Nmap, OpenVAS, Metasploit, ZAP, phishing, bruteforcing, reverse shell, privilege escalation, reporting
 * **CCNA 1-4** (Cisco Networking Academy, 2006) – network technologies, routing, switching
 
 ### Ongoing and planned
 
 * **Ongoing:** [Game Design for Beginners](https://skvt.cz/course/122-game-design-pro-zacatecniky) (SKVOT, 15 September – 15 December 2026) – Unreal Engine 5, game mechanics, level design; taken for the development of my own game [IronHell](https://ironhell.krato.cz) and further games in the future
-* Instructors, detailed syllabi and my further learning plan (in Czech): [github.com/kratocz/learning](https://github.com/kratocz/learning)
+* Detailed syllabi and my further learning plan (in Czech): [github.com/kratocz/learning](https://github.com/kratocz/learning)
 
 ## Interests
 

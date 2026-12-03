@@ -91,11 +91,11 @@ Lists that are not chronological put the most important item first, both the bul
 - Keep all three language versions structurally identical
 - "AI specialista" / "AI specialist" / "specjalista AI" appears at end of OSVČ/Self-employed description
 - LLM/AI skills include: "AI agents, RAG, fine-tuning, Prompt Engineering, AI Interaction Design"
-- Course entries format: `**[Course Name](link)** (provider, year, hours) – topics, final project`; a final project with a public repository links to it
+- Course entries format: `**[Course Name](link)** (provider, year, hours; instructor: Name, Company) – topics, final project`; a final project with a public repository links to it
 - Use full YouTube URLs in project links (not shortened versions)
 - Employer and university names in Work Experience/Education link to their websites (default theme link styling on web; common.css prints all content links as plain text)
 - Maintain DRY, SOLID, Scrum in "Selected Experience" section
-- Course sections are a condensed copy of the README in [kratocz/learning](https://github.com/kratocz/learning), which is the source of truth: completed courses keep its topics and final project word for word but drop the instructor, and the course name carries the link; an ongoing course is one line with the dates of the run actually taken and a few topics, without payment details or phone-call notes; planned and long-term considered courses, instructors and full syllabi appear only via the link to the learning repo. Never name the company that pays for the courses, nor its people - write only "the company that pays for my courses"
+- Course sections are a condensed copy of the README in [kratocz/learning](https://github.com/kratocz/learning), which is the source of truth: completed courses keep its topics and final project word for word, give the instructor with name and company only (without job title), and the course name carries the link; an ongoing course is one line with the dates of the run actually taken and a few topics, without payment details or phone-call notes; planned and long-term considered courses and full syllabi appear only via the link to the learning repo. Never name the company that pays for the courses, nor its people - write only "the company that pays for my courses"
 
 ### Print layout (CV printed to PDF)
 
