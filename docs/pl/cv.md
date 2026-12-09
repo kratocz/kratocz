@@ -88,7 +88,7 @@
 
 ### W trakcie i planowane
 
-* **W trakcie:** [Game design dla początkujących](https://skvt.cz/course/122-game-design-pro-zacatecniky) (SKVOT, 15 września – 15 grudnia 2026) – Unreal Engine 5, mechaniki gier, level design; w związku z tworzeniem własnej gry [IronHell](https://ironhell.krato.cz) i kolejnych gier w przyszłości
+* **W trakcie:** [Game design dla początkujących](https://skvt.cz/course/122-game-design-pro-zacatecniky) (SKVOT, 15 września – 15 grudnia 2026, 39h; prowadzące: Katarína Ferencová, Elsewhere Entertainment, i Lenka Krsová, Fool's Theory) – Unreal Engine 5, mechaniki gier, level design; w związku z tworzeniem własnej gry [IronHell](https://ironhell.krato.cz) i kolejnych gier w przyszłości; zadania domowe: mechanika skradania w UE5 ([wideo](https://www.youtube.com/watch?v=VnrnaBxlFDY)), grywalny poziom skradankowy Bandit Camp w Unreal Engine 5, Unity i Godot na macOS, Windows i Linux, wszystkie trzy wersje stworzone z Claude Code ([wideo](https://www.youtube.com/watch?v=9DLFFYalGLw), [do pobrania](https://drive.google.com/drive/folders/1YfHRLK5C4Eu14zBBz5wEobqMXH4Nl2ua?usp=sharing))
 * Szczegółowe programy i plan dalszej nauki (po czesku): [github.com/kratocz/learning](https://github.com/kratocz/learning)
 
 ## Zainteresowania

@@ -88,7 +88,7 @@
 
 ### Ongoing and planned
 
-* **Ongoing:** [Game Design for Beginners](https://skvt.cz/course/122-game-design-pro-zacatecniky) (SKVOT, 15 September – 15 December 2026) – Unreal Engine 5, game mechanics, level design; taken for the development of my own game [IronHell](https://ironhell.krato.cz) and further games in the future
+* **Ongoing:** [Game Design for Beginners](https://skvt.cz/course/122-game-design-pro-zacatecniky) (SKVOT, 15 September – 15 December 2026, 39h; instructors: Katarína Ferencová, Elsewhere Entertainment, and Lenka Krsová, Fool's Theory) – Unreal Engine 5, game mechanics, level design; taken for the development of my own game [IronHell](https://ironhell.krato.cz) and further games in the future; homework: a stealth mechanic in UE5 ([video](https://www.youtube.com/watch?v=VnrnaBxlFDY)), a playable stealth level Bandit Camp in Unreal Engine 5, Unity and Godot for macOS, Windows and Linux, all three versions built with Claude Code ([video](https://www.youtube.com/watch?v=9DLFFYalGLw), [download](https://drive.google.com/drive/folders/1YfHRLK5C4Eu14zBBz5wEobqMXH4Nl2ua?usp=sharing))
 * Detailed syllabi and my further learning plan (in Czech): [github.com/kratocz/learning](https://github.com/kratocz/learning)
 
 ## Interests

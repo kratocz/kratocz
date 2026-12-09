@@ -88,7 +88,7 @@
 
 ### Probíhající a plánované
 
-* **Probíhá:** [Game design pro začátečníky](https://skvt.cz/course/122-game-design-pro-zacatecniky) (SKVOT, 15. 9. – 15. 12. 2026) – Unreal Engine 5, herní mechaniky, level design; kvůli vývoji vlastní hry [IronHell](https://ironhell.krato.cz) a dalších her v budoucnu
+* **Probíhá:** [Game design pro začátečníky](https://skvt.cz/course/122-game-design-pro-zacatecniky) (SKVOT, 15. 9. – 15. 12. 2026, 39h; lektorky: Katarína Ferencová, Elsewhere Entertainment, a Lenka Krsová, Fool's Theory) – Unreal Engine 5, herní mechaniky, level design; kvůli vývoji vlastní hry [IronHell](https://ironhell.krato.cz) a dalších her v budoucnu; domácí úkoly: stealth mechanika v UE5 ([video](https://www.youtube.com/watch?v=VnrnaBxlFDY)), hratelný stealth level Bandit Camp v Unreal Engine 5, Unity a Godotu pro macOS, Windows a Linux, všechny tři verze vytvořené s Claude Code ([video](https://www.youtube.com/watch?v=9DLFFYalGLw), [ke stažení](https://drive.google.com/drive/folders/1YfHRLK5C4Eu14zBBz5wEobqMXH4Nl2ua?usp=sharing))
 * Podrobné osnovy a plán dalšího vzdělávání: [github.com/kratocz/learning](https://github.com/kratocz/learning)
 
 ## Zájmy
