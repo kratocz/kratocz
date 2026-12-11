@@ -29,7 +29,7 @@ I specialize in working with PHP, Docker, AI technologies, and Btrfs, focusing o
 - ⚙️ **Ansible playbooks** - The playbooks I use for my Linux servers and desktops (Debian, SUSE): [GitHub Repo](https://github.com/kratocz/ansible-my-playbooks)
 - 🎮 **IronHell** - My own top-down boomer shooter in Godot 4 for Android and iOS (alpha, also playable in the browser): [ironhell.krato.cz](https://ironhell.krato.cz)
 - 👁️ **Godot Visibility Polygon** - 2D visibility polygon (isovist) for Godot 4 for fog of war, 2D lighting and line of sight: [GitHub Repo](https://github.com/kratocz/godot-visibility-polygon)
-- ⚖️ **Tech Comparisons** - Dated technology comparisons that end with a verdict for a concrete context: [GitHub Repo](https://github.com/kratocz/tech-comparisons)
+- ⚖️ **Tech Comparisons** - Dated technology comparisons with a verdict: [GitHub Repo](https://github.com/kratocz/tech-comparisons)
 
 ## Curriculum Vitae (CV)
 

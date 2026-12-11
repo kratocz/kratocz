@@ -46,7 +46,7 @@
 * **Ansible playbooks** – the playbooks I use for my Linux servers and desktops (Debian, SUSE): [github.com/kratocz/ansible-my-playbooks](https://github.com/kratocz/ansible-my-playbooks)
 * **IronHell** – my own top-down boomer shooter in Godot 4 for Android and iOS (alpha, also playable in the browser): [ironhell.krato.cz](https://ironhell.krato.cz)
 * **Godot Visibility Polygon** – 2D visibility polygon (isovist) for Godot 4, an O(N log N) algorithm for fog of war, 2D lighting and line of sight: [github.com/kratocz/godot-visibility-polygon](https://github.com/kratocz/godot-visibility-polygon)
-* **Tech Comparisons** – dated technology comparisons that end with a verdict for a concrete context: [github.com/kratocz/tech-comparisons](https://github.com/kratocz/tech-comparisons)
+* **Tech Comparisons** – dated technology comparisons with a verdict: [github.com/kratocz/tech-comparisons](https://github.com/kratocz/tech-comparisons)
 
 ## Selected Experience
 

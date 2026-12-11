@@ -46,7 +46,7 @@
 * **Ansible playbooks** – playbooky, které používám pro své linuxové servery a desktopy (Debian, SUSE): [github.com/kratocz/ansible-my-playbooks](https://github.com/kratocz/ansible-my-playbooks)
 * **IronHell** – vlastní top-down boomer shooter v Godot 4 pro Android a iOS (alfa, hratelný i v prohlížeči): [ironhell.krato.cz](https://ironhell.krato.cz)
 * **Godot Visibility Polygon** – 2D visibility polygon (isovist) pro Godot 4, algoritmus O(N log N) pro fog of war, 2D osvětlení a line of sight: [github.com/kratocz/godot-visibility-polygon](https://github.com/kratocz/godot-visibility-polygon)
-* **Tech Comparisons** – datovaná srovnání technologií zakončená verdiktem pro konkrétní kontext: [github.com/kratocz/tech-comparisons](https://github.com/kratocz/tech-comparisons)
+* **Tech Comparisons** – datovaná srovnání technologií s verdiktem: [github.com/kratocz/tech-comparisons](https://github.com/kratocz/tech-comparisons)
 
 ## Vybrané zkušenosti
 
