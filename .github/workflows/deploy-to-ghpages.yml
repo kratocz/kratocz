@@ -33,7 +33,7 @@ jobs:
           poetry install
 
       - name: Build site
-        run: poetry run mkdocs build
+        run: poetry run mkdocs build --strict
 
       - name: Print output files
         run: ls -lhR site

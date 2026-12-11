@@ -47,6 +47,7 @@ The GitHub Actions workflow automatically handles deployment when pushing to `ma
 ├── mkdocs.yml           # MkDocs configuration
 ├── pyproject.toml       # Poetry configuration
 ├── scripts/print-cv.sh  # Print check: CV page count in all three languages
+├── scripts/wait-deploy.sh  # Deploy check: waits for the Actions run of HEAD, greps the live page
 └── dev                  # Development server script
 ```
 
@@ -57,6 +58,7 @@ The GitHub Actions workflow automatically handles deployment when pushing to `ma
 - The homepage (`docs/index.md`) serves as the main landing page
 - All content uses standard Markdown with some HTML for styling buttons
 - Links to external profiles and projects are maintained in the main index
+- The author's LinkedIn profile (English primary, Czech secondary) repeats the CV's headline, About text and work experience. When a CV change touches those, offer the same change on LinkedIn and make it only when asked; after adding or editing a position there, re-read the headline in both languages, because LinkedIn may overwrite it
 
 ### CV Structure and Versions
 
@@ -95,7 +97,7 @@ These record the author's decisions. An agent that wants to add a convention fro
 - Keep all three language versions structurally identical
 - "AI specialista" / "AI specialist" / "specjalista AI" appears at end of OSVČ/Self-employed description
 - LLM/AI skills include: "AI agents, RAG, fine-tuning, Prompt Engineering, AI Interaction Design"
-- Course entries format: `**[Course Name](link)** (provider, year, hours; instructor: Name, Company) – topics, final project`; a final project with a public repository links to it
+- Course entries format: `**[Course Name](link)** (provider, year, hours; instructor: Name, Company) – topics, final project`; a final project with a public repository links to it; the CCNA 1–4 entry is a deliberate exception (academy courses from 2006, no link and no instructor)
 - Use full YouTube URLs in project links (not shortened versions)
 - Employer and university names in Work Experience/Education link to their websites (default theme link styling on web; common.css prints all content links as plain text)
 - Maintain DRY, SOLID, Scrum in "Selected Experience" section
@@ -108,7 +110,7 @@ The CV is printed from the browser, so page breaks are controlled by the `@media
 
 The same block also makes print compact (12mm page margins, content across the full page width, 0.62rem type, tighter headings and lists) to keep the CV within three A4 pages.
 
-`scripts/print-cv.sh [output-dir]` runs the whole check below for all three languages and prints the page count and the first and last line of each page. To check page breaks, build the site into a temporary directory and append `@page { size: A4; }` to that copy's `assets/common.css` only (headless Chrome prints Letter by default, which moves every break). Serve it with `python3 -m http.server`, print each CV with `chrome --headless=new --no-pdf-header-footer --print-to-pdf=<out.pdf> http://127.0.0.1:<port>/<lang>/cv/` and read the first and last lines of each page with `pdftotext -f N -l N <out.pdf> -`. Check all three languages, since their text lengths differ.
+`scripts/print-cv.sh [output-dir]` runs the whole check below for all three languages and prints the page count and the first and last line of each page. To check page breaks, build the site into a temporary directory and append `@page { size: A4; }` to that copy's `assets/common.css` only (headless Chrome prints Letter by default, which moves every break). Serve it with `python3 -m http.server`, print each CV with `chrome --headless=new --no-pdf-header-footer --print-to-pdf=<out.pdf> http://127.0.0.1:<port>/<lang>/cv/` and read the first and last lines of each page with `pdftotext -f N -l N <out.pdf> -`. Check all three languages, since their text lengths differ. The Polish text is the longest, so its second page fills first; when it overflows, Research moves to the third page and Interests with the QR code land alone on a fourth. Shorten the Polish wording or free a line elsewhere on the first two pages.
 
 ## Deployment
 
@@ -117,3 +119,4 @@ The same block also makes print compact (12mm page margins, content across the f
 - Python 3.13 is the target version
 - Built site is deployed to GitHub Pages
 - Site URL: https://krato.cz/ (custom domain)
+- After a push, `scripts/wait-deploy.sh [text] [page-path]` waits for the Actions run of HEAD and checks that the live page (default `/cs/cv/`) contains the text

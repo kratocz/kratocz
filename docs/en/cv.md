@@ -5,7 +5,7 @@
 * **Contact:** 📧 [krato@krato.cz](mailto:krato@krato.cz) | 📱 +420776762237 | 🌍 [krato.cz](https://krato.cz)
 * **Languages:** Czech (native speaker), English (spoken communication at work, reading and writing technical documentation and correspondence)
 * **Profiles:** 🐙 [GitHub](https://github.com/kratocz), 👨‍💼 [LinkedIn](https://www.linkedin.com/in/kratocz/), ▶️ [YouTube](https://www.youtube.com/@kratocz), 🐳 [Docker Hub](https://hub.docker.com/u/krato), 🤗 [Hugging Face](https://huggingface.co/kratocz)
-* ID: 03645762 | Date of birth: October 9, 1981 | Address: Havanská 2808, 390 05 Tábor, Czech Republic
+* Company ID (IČ): 03645762 | Date of birth: October 9, 1981 | Address: Havanská 2808, 390 05 Tábor, Czech Republic
 * **Current CV versions:** 🇨🇿 [Česky](https://krato.cz/cs/cv) | 🇺🇸 [English](https://krato.cz/en/cv) | 🇵🇱 [Polski](https://krato.cz/pl/cv) | 🖨️ For printing, use your browser's print function
 
 ## Work Experience

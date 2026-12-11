@@ -5,7 +5,7 @@
 * **Kontakt:** 📧 [krato@krato.cz](mailto:krato@krato.cz) | 📱 +420776762237 | 🌍 [krato.cz](https://krato.cz)
 * **Języki:** czeski (język ojczysty), angielski (komunikacja w pracy, czytanie i pisanie dokumentacji technicznej i korespondencji); polskiego nie znam – w pracy komunikuję się po angielsku
 * **Profile:** 🐙 [GitHub](https://github.com/kratocz), 👨‍💼 [LinkedIn](https://www.linkedin.com/in/kratocz/), ▶️ [YouTube](https://www.youtube.com/@kratocz), 🐳 [Docker Hub](https://hub.docker.com/u/krato), 🤗 [Hugging Face](https://huggingface.co/kratocz)
-* NIP: 03645762 | Data urodzenia: 9 października 1981 | Adres: Havanská 2808, 390 05 Tábor, Czechy
+* IČ: 03645762 | Data urodzenia: 9 października 1981 | Adres: Havanská 2808, 390 05 Tábor, Czechy
 * **Aktualna wersja CV:** 🇨🇿 [Česky](https://krato.cz/cs/cv) | 🇺🇸 [English](https://krato.cz/en/cv) | 🇵🇱 [Polski](https://krato.cz/pl/cv) | 🖨️ Do druku użyj funkcji drukowania w przeglądarce
 
 ## Doświadczenie zawodowe
