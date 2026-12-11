@@ -42,8 +42,8 @@ The GitHub Actions workflow automatically handles deployment when pushing to `ma
 │   ├── cs/cv.md         # Czech CV
 │   ├── en/cv.md         # English CV
 │   ├── pl/cv.md         # Polish CV
-│   └── assets/          # Static assets referenced in docs (common.css, QR codes)
-├── overrides/           # Custom MkDocs theme overrides
+│   └── assets/          # Static assets referenced in docs (common.css, QR codes incl. qr-<lang>-cv.svg for the print header)
+├── overrides/           # Custom MkDocs theme overrides (main.html adds the print-header QR code to the CV pages)
 ├── mkdocs.yml           # MkDocs configuration
 ├── pyproject.toml       # Poetry configuration
 ├── scripts/print-cv.sh  # Print check: CV page count in all three languages
@@ -108,7 +108,9 @@ These record the author's decisions. An agent that wants to add a convention fro
 
 The CV is printed from the browser, so page breaks are controlled by the `@media print` block in `docs/assets/common.css`. Firefox and Safari ignore `break-after: avoid`, so blocks are kept together by an `::after` pseudo-element that reserves space below an element with `break-inside: avoid` and gives it back with a negative margin: `h2`/`h3` reserve 5rem so a heading never ends a page, and the second-to-last list item reserves 2.5rem so the last item never starts a page alone. New keep-together rules should use the same technique.
 
-The same block also makes print compact (12mm page margins, content across the full page width, 0.62rem type, tighter headings and lists) to keep the CV within three A4 pages.
+The same block also makes print compact (12mm page margins, content across the full page width, 0.606rem type, tighter headings and lists) to keep the CV within three A4 pages.
+
+The printed CV has its own header: the photo on the left, the name with the page title under it in the middle, and on the right a QR code of the same size (15mm) with the address of the printed page (`https://krato.cz/<lang>/cv`). `overrides/main.html` puts the QR image before the header on the CV pages only, and the print rules address the header and the content through sibling selectors from it, so other pages keep the plain header; on screen the QR is hidden. The page's `h1` is hidden in print because the header carries the title. The header must not be wider than the page: when it overflowed, the browser shrank the whole page by about 1.8 %, which is why the type size looks odd. The three QR files are static; regenerate one with `qrencode -t SVG -l M -m 2 -o docs/assets/qr-<lang>-cv.svg "https://krato.cz/<lang>/cv"`.
 
 `scripts/print-cv.sh [output-dir]` runs the whole check below for all three languages and prints the page count and the first and last line of each page. To check page breaks, build the site into a temporary directory and append `@page { size: A4; }` to that copy's `assets/common.css` only (headless Chrome prints Letter by default, which moves every break). Serve it with `python3 -m http.server`, print each CV with `chrome --headless=new --no-pdf-header-footer --print-to-pdf=<out.pdf> http://127.0.0.1:<port>/<lang>/cv/` and read the first and last lines of each page with `pdftotext -f N -l N <out.pdf> -`. Check all three languages, since their text lengths differ. The Polish text is the longest, so its second page fills first; when it overflows, Research moves to the third page and Interests with the QR code land alone on a fourth. Shorten the Polish wording or free a line elsewhere on the first two pages.
 

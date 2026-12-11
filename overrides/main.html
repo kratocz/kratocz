@@ -1,2 +1,13 @@
 {% extends "base.html" %}
 
+{#- Print only: a QR code with the address of the printed CV, shown in the
+    header opposite the photo (see "Print layout" in AGENTS.md). It stands
+    before the header so the print rules in common.css can address the
+    header and the content of the CV pages through sibling selectors. -#}
+{% block header %}
+  {% if page and page.url and page.url.endswith("/cv/") %}
+    {% set qr_slug = page.url.strip("/").replace("/", "-") %}
+    <img class="print-qr" src="{{ ('assets/qr-' ~ qr_slug ~ '.svg') | url }}" alt="QR code: krato.cz/{{ page.url.strip('/') }}">
+  {% endif %}
+  {{ super() }}
+{% endblock %}

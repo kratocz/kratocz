@@ -30,6 +30,11 @@ header span.md-ellipsis {
     width: 100%;
 }
 
+/* The QR code with the page address is for the printed CV only. */
+img.print-qr {
+    display: none;
+}
+
 h1#intro {
     font-size: 0;
     margin-top: -2rem;
@@ -66,6 +71,70 @@ table {
         color: black;
     }
 
+    /* Header of the printed CV: the photo on the left and, opposite it,
+       a QR code of the same size with the address of the printed page.
+       The QR image precedes the header only on the CV pages (see
+       overrides/main.html), so these rules leave other pages alone.
+       The drawer icon is hidden, the page title moves from the content
+       into the header under the name, and the title block gets the same
+       inset on both sides so it stays centred between the two pictures. */
+    img.print-qr {
+        display: block;
+        position: absolute;
+        top: 2mm;
+        right: 2mm;
+        width: 15mm;
+        height: 15mm;
+        z-index: 5;
+    }
+
+    .print-qr + .md-header .md-header__button[for="__drawer"],
+    .print-qr + .md-header .md-header__source {
+        display: none;
+    }
+
+    .print-qr + .md-header .md-header__inner {
+        align-items: center;
+        padding: 0 2mm;
+    }
+
+    .print-qr + .md-header .md-header__button.md-logo {
+        margin: 0;
+        padding: 2mm 0;
+    }
+
+    .print-qr + .md-header .md-header__button.md-logo img {
+        display: block;
+        width: 15mm;
+        height: 15mm;
+    }
+
+    .print-qr + .md-header .md-header__title {
+        height: auto;
+        margin: 0 15mm 0 0;
+        line-height: 1.35;
+    }
+
+    .print-qr + .md-header .md-header__ellipsis {
+        height: auto;
+    }
+
+    .print-qr + .md-header .md-header__topic {
+        position: static;
+        padding-right: 0;
+        opacity: 1;
+        transform: none;
+    }
+
+    .print-qr + .md-header .md-header__topic + .md-header__topic {
+        font-size: 0.7rem;
+        font-weight: 400;
+    }
+
+    .print-qr ~ .md-container .md-typeset h1 {
+        display: none;
+    }
+
     header div.md-header__topic {
         padding-right: 4rem;
     }
@@ -90,8 +159,12 @@ table {
         padding-top: 0;
     }
 
+    /* 0.606rem prints practically the same size as the earlier 0.62rem
+       did (0.609rem would be exact): the old header overflowed the page
+       width, so the browser shrank the whole page by about 1.8 %. The
+       header now fits and nothing is shrunk; the rest is a little slack. */
     .md-typeset {
-        font-size: 0.62rem;
+        font-size: 0.606rem;
     }
 
     .md-typeset h1 {
