@@ -50,6 +50,7 @@
 
 ## Vybrané zkušenosti
 
+* **Vývoj s AI agenty:** od listopadu 2025 denně pracuji s Claude Code, běžně řídím 3–8 paralelních agentů v tmux (konzultace návrhu, tvorba úkolů, implementace, testy, code review, dokumentace, autonomní běh přes noc)
 * **PHP expertise:** Nette, Latte i Smarty, DRY a SOLID; webové prezentace, administrační rozhraní, intranetové systémy, e-commerce a backendová API
 * **Agilní workflow:** denní Scrum videomeetingy v angličtině, projektové řízení (ClickUp/Jira), verzování a CI/CD (GitLab, GitHub), vývoj (IntelliJ IDEA Ultimate, Claude Code)
 * **Programátorské soutěže:** ACM ICPC – reprezentace ČR na evropském kole v Budapešti (2005, 2006), celostátním kole v Praze (2004–2006), reprezentace na krajském (České Budějovice) a celostátním kole (Mladá Boleslav, 1997) během základní a střední školy
