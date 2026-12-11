@@ -50,7 +50,7 @@
 
 ## Selected Experience
 
-* **Development with AI agents:** since November 2025 I work with Claude Code daily, routinely running 3–8 agents in parallel in tmux (design consultation, task creation, implementation, tests, code review, documentation, autonomous overnight runs)
+* **Development with AI agents:** since November 2025 I work with Claude Code daily, routinely running 3–8 agents in parallel in tmux (design consultation, task creation, implementation, tests, code review, documentation, autonomous overnight runs); my own skills, hooks and plugins, see Public Projects
 * **PHP expertise:** Nette, Latte and Smarty, DRY and SOLID; web presentations, admin interfaces, intranet systems, e-commerce and backend APIs
 * **Agile workflow:** daily Scrum video meetings in English, project management (ClickUp/Jira), version control and CI/CD (GitLab, GitHub), development (IntelliJ IDEA Ultimate, Claude Code)
 * **Programming contests:** ACM ICPC – Czech Republic representation at European round in Budapest (2005, 2006), nationwide round in Prague (2004–2006), regional (České Budějovice) and nationwide round (Mladá Boleslav, 1997) during elementary and high school
