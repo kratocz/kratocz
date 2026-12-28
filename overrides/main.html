@@ -1,5 +1,12 @@
 {% extends "base.html" %}
 
+{#- Cloudflare Web Analytics (see "Analytics" in AGENTS.md). The token is
+    public: it is visible in every page and only works for krato.cz. -#}
+{% block analytics %}
+  {{ super() }}
+  <script type="module" src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "65409417593844d38e39f8ce2d8f18e5"}'></script>{# gitleaks:allow #}
+{% endblock %}
+
 {#- Print only: a QR code with the address of the printed CV, shown in the
     header opposite the photo (see "Print layout" in AGENTS.md). It stands
     before the header so the print rules in common.css can address the

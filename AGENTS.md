@@ -43,7 +43,7 @@ The GitHub Actions workflow automatically handles deployment when pushing to `ma
 │   ├── en/cv.md         # English CV
 │   ├── pl/cv.md         # Polish CV
 │   └── assets/          # Static assets referenced in docs (common.css, QR codes incl. qr-<lang>-cv.svg for the print header)
-├── overrides/           # Custom MkDocs theme overrides (main.html adds the print-header QR code to the CV pages)
+├── overrides/           # Custom MkDocs theme overrides (main.html adds the print-header QR code to the CV pages and the analytics snippet to all pages)
 ├── mkdocs.yml           # MkDocs configuration
 ├── pyproject.toml       # Poetry configuration
 ├── scripts/print-cv.sh  # Print check: CV page count in all three languages
@@ -113,6 +113,12 @@ The same block also makes print compact (12mm page margins, content across the f
 The printed CV has its own header: the photo on the left, the name with the page title under it in the middle, and on the right a QR code of the same size (15mm) with the address of the printed page (`https://krato.cz/<lang>/cv`). `overrides/main.html` puts the QR image before the header on the CV pages only, and the print rules address the header and the content through sibling selectors from it, so other pages keep the plain header; on screen the QR is hidden. The page's `h1` is hidden in print because the header carries the title. The header must not be wider than the page: when it overflowed, the browser shrank the whole page by about 1.8 %, which is why the type size looks odd. The three QR files are static; regenerate one with `qrencode -t SVG -l M -m 2 -o docs/assets/qr-<lang>-cv.svg "https://krato.cz/<lang>/cv"`.
 
 `scripts/print-cv.sh [output-dir]` runs the whole check below for all three languages and prints the page count and the first and last line of each page. To check page breaks, build the site into a temporary directory and append `@page { size: A4; }` to that copy's `assets/common.css` only (headless Chrome prints Letter by default, which moves every break). Serve it with `python3 -m http.server`, print each CV with `chrome --headless=new --no-pdf-header-footer --print-to-pdf=<out.pdf> http://127.0.0.1:<port>/<lang>/cv/` and read the first and last lines of each page with `pdftotext -f N -l N <out.pdf> -`. Check all three languages, since their text lengths differ. The Polish text is the longest, so its second page fills first; when it overflows, Research moves to the third page and Interests with the QR code land alone on a fourth. Shorten the Polish wording or free a line elsewhere on the first two pages.
+
+## Analytics
+
+The site is measured by Cloudflare Web Analytics (no cookies, so no consent banner). The snippet is in the `analytics` block of `overrides/main.html` and therefore on every page including the 404; the redirect stubs do not have it. The token is public and only works for `krato.cz`: Cloudflare rejects hits from other hostnames, so `mkdocs serve` and `scripts/print-cv.sh` do not skew the numbers. The script has no `integrity` attribute on purpose, because Cloudflare does not version it.
+
+Read the data in the Cloudflare dashboard → Observability → Analytics → Web analytics → `krato.cz`. Views up to the last 7 days are exact; older data is kept as a sample of about 10 %, so on a site with little traffic the 30-day view can say "No data" even when there were visits.
 
 ## Deployment
 
