@@ -46,6 +46,7 @@ The GitHub Actions workflow automatically handles deployment when pushing to `ma
 ├── overrides/           # Custom MkDocs theme overrides (main.html adds the print-header QR code to the CV pages and the analytics snippet to all pages)
 ├── mkdocs.yml           # MkDocs configuration
 ├── pyproject.toml       # Poetry configuration
+├── README.md            # GitHub profile page (repeats the homepage's profiles and projects)
 ├── scripts/print-cv.sh  # Print check: CV page count in all three languages
 ├── scripts/wait-deploy.sh  # Deploy check: waits for the Actions run of HEAD, greps the live page
 └── dev                  # Development server script
@@ -58,6 +59,7 @@ The GitHub Actions workflow automatically handles deployment when pushing to `ma
 - The homepage (`docs/index.md`) serves as the main landing page
 - All content uses standard Markdown with some HTML for styling buttons
 - Links to external profiles and projects are maintained in the main index
+- `README.md` is the author's GitHub profile page and repeats the homepage's profiles and public projects. A new public project goes to `docs/index.md`, `README.md` (same line as the homepage) and all three CVs, and into the order listed under Key sections
 - The author's LinkedIn profile (English primary, Czech secondary) repeats the CV's headline, About text and work experience. When a CV change touches those, offer the same change on LinkedIn and make it only when asked; after adding or editing a position there, re-read the headline in both languages, because LinkedIn may overwrite it
 
 ### CV Structure and Versions
@@ -102,7 +104,7 @@ These record the author's decisions. An agent that wants to add a convention fro
 - Employer and university names in Work Experience/Education link to their websites (default theme link styling on web; common.css prints all content links as plain text)
 - Maintain DRY, SOLID, Scrum in "Selected Experience" section
 - Write only experience the author has confirmed and can expand on in an interview; when the origin of a claim is unclear, ask instead of keeping or embellishing it
-- Course sections are a condensed copy of the README in [kratocz/learning](https://github.com/kratocz/learning), which is the source of truth: completed courses keep its topics and final project word for word, give the instructor with name and company only (without job title); the Game Design course also names each instructor's better-known former studio (CD Projekt RED, Warhorse Studios), and the course name carries the link; an ongoing course is one line with the dates of the run actually taken, the instructors, a few topics and the homework handed in so far (videos and downloads linked), without payment details or phone-call notes; planned and long-term considered courses and full syllabi appear only via the link to the learning repo. Never name the company that pays for the courses, nor its people - write only "the company that pays for my courses"
+- Course sections are a condensed copy of the README in [kratocz/learning](https://github.com/kratocz/learning), which is the source of truth: completed courses keep its topics and final project word for word, give the instructor with name and company only (without job title), and the course name carries the link; an ongoing course is one line with the dates of the run actually taken, the instructors, a few topics and the homework handed in so far (videos and downloads linked), without payment details or phone-call notes; planned and long-term considered courses and full syllabi appear only via the link to the learning repo. The Game Design course also names each instructor's better-known former studio (CD Projekt RED, Warhorse Studios). Never name the company that pays for the courses, nor its people - write only "the company that pays for my courses"
 
 ### Print layout (CV printed to PDF)
 
@@ -112,7 +114,7 @@ The same block also makes print compact (12mm page margins, content across the f
 
 The printed CV has its own header: the photo on the left, the name with the page title under it in the middle, and on the right a QR code of the same size (15mm) with the address of the printed page (`https://krato.cz/<lang>/cv`). `overrides/main.html` puts the QR image before the header on the CV pages only, and the print rules address the header and the content through sibling selectors from it, so other pages keep the plain header; on screen the QR is hidden. The page's `h1` is hidden in print because the header carries the title. The header must not be wider than the page: when it overflowed, the browser shrank the whole page by about 1.8 %, which is why the type size looks odd. The three QR files are static; regenerate one with `qrencode -t SVG -l M -m 2 -o docs/assets/qr-<lang>-cv.svg "https://krato.cz/<lang>/cv"`.
 
-`scripts/print-cv.sh [output-dir]` runs the whole check below for all three languages and prints the page count and the first and last line of each page. To check page breaks, build the site into a temporary directory and append `@page { size: A4; }` to that copy's `assets/common.css` only (headless Chrome prints Letter by default, which moves every break). Serve it with `python3 -m http.server`, print each CV with `chrome --headless=new --no-pdf-header-footer --print-to-pdf=<out.pdf> http://127.0.0.1:<port>/<lang>/cv/` and read the first and last lines of each page with `pdftotext -f N -l N <out.pdf> -`. Check all three languages, since their text lengths differ. The Polish text is the longest, so its second page fills first; when it overflows, Research moves to the third page and Interests with the QR code land alone on a fourth. Shorten the Polish wording or free a line elsewhere on the first two pages.
+`scripts/print-cv.sh [output-dir]` runs the whole check below for all three languages and prints the page count and the first and last line of each page. To check page breaks, build the site into a temporary directory and append `@page { size: A4; }` to that copy's `assets/common.css` only (headless Chrome prints Letter by default, which moves every break). Serve it with `python3 -m http.server`, print each CV with `chrome --headless=new --no-pdf-header-footer --print-to-pdf=<out.pdf> http://127.0.0.1:<port>/<lang>/cv/` and read the first and last lines of each page with `pdftotext -f N -l N <out.pdf> -`. Check all three languages, since their text lengths differ. The second page is full in Polish and English, the Czech text is shorter; when it overflows, Research moves to the third page and the QR code, in Polish also Interests, lands on a fourth. Free as many lines on the first two pages as the new text takes; the cheapest ones are entries whose last printed line holds nothing but the link.
 
 ## Analytics
 
@@ -127,4 +129,4 @@ Read the data in the Cloudflare dashboard → Observability → Analytics → We
 - Python 3.13 is the target version
 - Built site is deployed to GitHub Pages
 - Site URL: https://krato.cz/ (custom domain)
-- After a push, `scripts/wait-deploy.sh [text] [page-path]` waits for the Actions run of HEAD and checks that the live page (default `/cs/cv/`) contains the text
+- After a push, `scripts/wait-deploy.sh [text] [page-path...]` waits for the Actions run of HEAD and checks that every given live page (default `/cs/cv/`) contains the text, e.g. `scripts/wait-deploy.sh 'Open LLM Picks' / /cs/cv/ /en/cv/ /pl/cv/`
