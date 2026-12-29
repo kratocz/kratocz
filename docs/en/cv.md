@@ -41,10 +41,11 @@
 * **AI Agent Skills** – skill collection for Claude Code, Codex, Antigravity CLI and other agents (code review, time tracking, MikroTik audit, second opinion, retrospectives): [github.com/kratocz/skills](https://github.com/kratocz/skills)
 * **Claude Code Plugins** – marketplace of hook-based plugins for Claude Code (desktop notifications, session log, session state in tmux): [github.com/kratocz/claude-plugins](https://github.com/kratocz/claude-plugins)
 * **MCP Auth Per-Tool RBAC** – extension of Christian Posta's MCP server authorization tutorial with per-tool RBAC (Keycloak, OAuth 2.0), a FastMCP migration and tests: [github.com/kratocz/mcp-auth-step-by-step/tree/feature/per-tool-rbac/docs](https://github.com/kratocz/mcp-auth-step-by-step/tree/feature/per-tool-rbac/docs)
-* **bibcut** – finds riders in race footage by their start number: tracks people through the video, reads the numbers on their jerseys, and produces timestamps for the YouTube video description and ready-to-run ffmpeg cuts (Python): [github.com/kratocz/bibcut](https://github.com/kratocz/bibcut)
+* **open-llm-picks** – open-weight LLMs worth running on your own hardware, picked by memory size and task, with my own benchmarks (coding, knowledge, tool calling, Czech): [github.com/kratocz/open-llm-picks](https://github.com/kratocz/open-llm-picks)
+* **bibcut** – finds riders in race footage by their start number: tracks people through the video, reads the jersey numbers, and produces timestamps for the YouTube description and ready-to-run ffmpeg cuts (Python): [github.com/kratocz/bibcut](https://github.com/kratocz/bibcut)
 * **Kratokurz** – YouTube tutorials about Docker, Btrfs and Linux administration (Czech): [youtube.com/playlist?list=PLaudh7Uy_4tV-xpzPtFln51tNqA7nLJ_x](https://www.youtube.com/playlist?list=PLaudh7Uy_4tV-xpzPtFln51tNqA7nLJ_x)
 * **Ansible playbooks** – the playbooks I use for my Linux servers and desktops (Debian, SUSE): [github.com/kratocz/ansible-my-playbooks](https://github.com/kratocz/ansible-my-playbooks)
-* **IronHell** – my own top-down boomer shooter in Godot 4 for Android and iOS (alpha, also playable in the browser): [ironhell.krato.cz](https://ironhell.krato.cz)
+* **IronHell** – my own top-down boomer shooter in Godot 4 for Android and iOS (alpha, also in the browser): [ironhell.krato.cz](https://ironhell.krato.cz)
 * **Godot Visibility Polygon** – 2D visibility polygon (isovist) for Godot 4, an O(N log N) algorithm for fog of war, 2D lighting and line of sight: [github.com/kratocz/godot-visibility-polygon](https://github.com/kratocz/godot-visibility-polygon)
 * **Tech Comparisons** – dated technology comparisons with a verdict: [github.com/kratocz/tech-comparisons](https://github.com/kratocz/tech-comparisons)
 
