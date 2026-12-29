@@ -33,7 +33,7 @@ I also run a Czech Facebook group focused on critical thinking and logical reaso
 - 🧠 **AI Agent Skills** - Skill collection for Claude Code, Codex, Antigravity CLI and other agents (code review, time tracking, MikroTik audit, second opinion, retrospectives): [GitHub Repo](https://github.com/kratocz/skills)
 - 🔌 **Claude Code Plugins** - Marketplace of hook-based plugins for Claude Code (desktop notifications, session log, session state in tmux): [GitHub Repo](https://github.com/kratocz/claude-plugins)
 - 🔐 **MCP Auth Per-Tool RBAC** - Extension of an MCP server authorization tutorial with per-tool RBAC (Keycloak, OAuth 2.0), a FastMCP migration and tests: [GitHub Repo](https://github.com/kratocz/mcp-auth-step-by-step/tree/feature/per-tool-rbac/docs)
-- 🤖 **open-llm-picks** - Open-weight LLMs worth running on your own hardware, picked by memory size and task, with my own benchmarks (coding, knowledge, tool calling, Czech): [GitHub Repo](https://github.com/kratocz/open-llm-picks)
+- 🤖 **Open LLM Picks** - Open-weight LLMs worth running on your own hardware, picked by memory size and task, with my own benchmarks (coding, knowledge, tool calling, Czech): [GitHub Repo](https://github.com/kratocz/open-llm-picks)
 - 🚴 **bibcut** - Finds riders in race footage by their start number and produces YouTube timestamps and ffmpeg cuts (Python): [GitHub Repo](https://github.com/kratocz/bibcut)
 - 🐧 **Kratokurz** - YouTube tutorials about Docker, Btrfs and Linux administration (in Czech): [YouTube Playlist](https://youtube.com/playlist?list=PLaudh7Uy_4tV-xpzPtFln51tNqA7nLJ_x)
 - ⚙️ **Ansible playbooks** - The playbooks I use for my Linux servers and desktops (Debian, SUSE): [GitHub Repo](https://github.com/kratocz/ansible-my-playbooks)
