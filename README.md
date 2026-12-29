@@ -14,6 +14,7 @@ I specialize in working with PHP, Docker, AI technologies, and Btrfs, focusing o
 | ▶️ YouTube:     | [www.youtube.com/@kratocz](https://www.youtube.com/@kratocz)                         |
 | 🐳 Docker Hub:  | [hub.docker.com/u/krato](https://hub.docker.com/u/krato)                             |
 | 🤗 Hugging Face:| [huggingface.co/kratocz](https://huggingface.co/kratocz)                             |
+| 📊 Kaggle:      | [www.kaggle.com/kratocz](https://www.kaggle.com/kratocz)                             |
 | 📘 Facebook:    | [facebook.com/kratocz](https://www.facebook.com/kratocz)                             |
 | ☁️ Bluesky:     | [bsky.app/profile/kratocz.bsky.social](https://bsky.app/profile/kratocz.bsky.social) |
 | 🐦 Twitter (X): | [x.com/kratocz](https://x.com/kratocz)                                               |
